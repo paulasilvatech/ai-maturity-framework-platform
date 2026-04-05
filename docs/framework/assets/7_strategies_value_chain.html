@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>7 Strategies Value Chain — AI Maturity Framework</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #f5f5f5; display: flex; justify-content: center; align-items: center; min-height: 100vh; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
+  .container { width: 1400px; padding: 20px; }
+
+  svg text { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
+
+  /* Arrow marker definitions are inline in SVG */
+</style>
+</head>
+<body>
+<div class="container">
+<svg viewBox="0 0 1360 820" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Solid arrow markers -->
+    <marker id="arrow-blue" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#0078D4"/>
+    </marker>
+    <marker id="arrow-purple" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#7719AA"/>
+    </marker>
+    <marker id="arrow-orange" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#D83B01"/>
+    </marker>
+    <marker id="arrow-green" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#107C10"/>
+    </marker>
+    <marker id="arrow-gray" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#D83B01"/>
+    </marker>
+    <!-- Drop shadows -->
+    <filter id="shadow" x="-4%" y="-4%" width="108%" height="116%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#000" flood-opacity="0.10"/>
+    </filter>
+    <filter id="shadow-sm" x="-2%" y="-2%" width="104%" height="108%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.08"/>
+    </filter>
+    <!-- Gradient backgrounds -->
+    <linearGradient id="bg-gradient" x1="0" y1="0" x2="1360" y2="820" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fafafa"/>
+      <stop offset="100%" stop-color="#f0f0f0"/>
+    </linearGradient>
+    <linearGradient id="header-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0078D4"/>
+      <stop offset="100%" stop-color="#005A9E"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1360" height="820" rx="16" fill="url(#bg-gradient)" stroke="#e0e0e0" stroke-width="1"/>
+
+  <!-- Header bar -->
+  <rect x="0" y="0" width="1360" height="72" rx="16" fill="url(#header-grad)"/>
+  <rect x="0" y="40" width="1360" height="32" fill="url(#header-grad)"/>
+  <text x="680" y="44" text-anchor="middle" fill="#fff" font-size="26" font-weight="700" letter-spacing="1.5">7 STRATEGIES VALUE CHAIN</text>
+  <text x="680" y="62" text-anchor="middle" fill="rgba(255,255,255,0.75)" font-size="13" font-weight="400">AI Maturity Framework — Engagement &amp; Execution Model</text>
+
+  <!-- Legend -->
+  <g transform="translate(40, 92)">
+    <rect x="0" y="0" width="380" height="36" rx="8" fill="#fff" filter="url(#shadow-sm)" opacity="0.9"/>
+    <rect x="12" y="10" width="14" height="14" rx="3" fill="#0078D4"/>
+    <text x="32" y="21" fill="#333" font-size="11" font-weight="500">GitHub Ecosystem</text>
+    <rect x="136" y="10" width="14" height="14" rx="3" fill="#7719AA"/>
+    <text x="156" y="21" fill="#333" font-size="11" font-weight="500">AI Platform</text>
+    <rect x="232" y="10" width="14" height="14" rx="3" fill="#107C10"/>
+    <text x="252" y="21" fill="#333" font-size="11" font-weight="500">App Modernization</text>
+    <rect x="350" y="10" width="14" height="14" rx="3" fill="#D83B01"/>
+    <text x="368" y="21" fill="#333" font-size="11" font-weight="500"></text>
+  </g>
+  <g transform="translate(940, 92)">
+    <rect x="0" y="0" width="380" height="36" rx="8" fill="#fff" filter="url(#shadow-sm)" opacity="0.9"/>
+    <rect x="12" y="10" width="14" height="14" rx="3" fill="#D83B01"/>
+    <text x="32" y="21" fill="#333" font-size="11" font-weight="500">Security &amp; Governance</text>
+    <line x1="175" y1="17" x2="210" y2="17" stroke="#333" stroke-width="2.5"/>
+    <polygon points="208,14 214,17 208,20" fill="#333"/>
+    <text x="220" y="21" fill="#333" font-size="11" font-weight="500">Primary Flow</text>
+    <line x1="290" y1="17" x2="325" y2="17" stroke="#D83B01" stroke-width="2" stroke-dasharray="6,3"/>
+    <polygon points="323,14 329,17 323,20" fill="#D83B01"/>
+    <text x="335" y="21" fill="#333" font-size="11" font-weight="500">S7 Integration</text>
+  </g>
+
+  <!-- ==================== STRATEGY NODES ==================== -->
+
+  <!-- S1: GitHub Platform Migration -->
+  <g transform="translate(80, 200)" filter="url(#shadow)">
+    <rect width="220" height="130" rx="12" fill="#fff" stroke="#0078D4" stroke-width="2.5"/>
+    <rect width="220" height="42" rx="12" fill="#0078D4"/>
+    <rect x="0" y="30" width="220" height="12" fill="#0078D4"/>
+    <text x="110" y="28" text-anchor="middle" fill="#fff" font-size="16" font-weight="700">S1</text>
+    <text x="110" y="65" text-anchor="middle" fill="#1a1a1a" font-size="14" font-weight="700">GitHub Platform</text>
+    <text x="110" y="83" text-anchor="middle" fill="#1a1a1a" font-size="14" font-weight="700">Migration</text>
+    <text x="110" y="108" text-anchor="middle" fill="#666" font-size="11">GHEC  |  GHAS  |  PRU</text>
+    <text x="110" y="122" text-anchor="middle" fill="#666" font-size="11">GitHub Copilot</text>
+  </g>
+
+  <!-- S5: GHCP Expansion -->
+  <g transform="translate(80, 430)" filter="url(#shadow)">
+    <rect width="220" height="130" rx="12" fill="#fff" stroke="#0078D4" stroke-width="2.5"/>
+    <rect width="220" height="42" rx="12" fill="#0078D4"/>
+    <rect x="0" y="30" width="220" height="12" fill="#0078D4"/>
+    <text x="110" y="28" text-anchor="middle" fill="#fff" font-size="16" font-weight="700">S5</text>
+    <text x="110" y="65" text-anchor="middle" fill="#1a1a1a" font-size="14" font-weight="700">GHCP</text>
+    <text x="110" y="83" text-anchor="middle" fill="#1a1a1a" font-size="14" font-weight="700">Expansion</text>
+    <text x="110" y="108" text-anchor="middle" fill="#666" font-size="11">Copilot Business</text>
+    <text x="110" y="122" text-anchor="middle" fill="#666" font-size="11">Copilot Enterprise</text>
+  </g>
+
+  <!-- S6: Agentic Activation -->
+  <g transform="translate(480, 430)" filter="url(#shadow)">
+    <rect width="220" height="130" rx="12" fill="#fff" stroke="#0078D4" stroke-width="2.5"/>
+    <rect width="220" height="42" rx="12" fill="#0078D4"/>
+    <rect x="0" y="30" width="220" height="12" fill="#0078D4"/>
+    <text x="110" y="28" text-anchor="middle" fill="#fff" font-size="16" font-weight="700">S6</text>
+    <text x="110" y="65" text-anchor="middle" fill="#1a1a1a" font-size="14" font-weight="700">Agentic</text>
+    <text x="110" y="83" text-anchor="middle" fill="#1a1a1a" font-size="14" font-weight="700">Activation</text>
+    <text x="110" y="108" text-anchor="middle" fill="#666" font-size="11">Agent HQ | Agent Mode</text>
+    <text x="110" y="122" text-anchor="middle" fill="#666" font-size="11">Custom Agents (MCP)</text>
+  </g>
+
+  <!-- S2: Foundry + SRE -->
+  <g transform="translate(480, 200)" filter="url(#shadow)">
+    <rect width="220" height="130" rx="12" fill="#fff" stroke="#7719AA" stroke-width="2.5"/>
+    <rect width="220" height="42" rx="12" fill="#7719AA"/>
+    <rect x="0" y="30" width="220" height="12" fill="#7719AA"/>
+    <text x="110" y="28" text-anchor="middle" fill="#fff" font-size="16" font-weight="700">S2</text>
+    <text x="110" y="65" text-anchor="middle" fill="#1a1a1a" font-size="14" font-weight="700">Foundry + SRE</text>
+    <text x="110" y="83" text-anchor="middle" fill="#1a1a1a" font-size="14" font-weight="700">Agent Platform</text>
+    <text x="110" y="108" text-anchor="middle" fill="#666" font-size="11">Azure AI Foundry</text>
+    <text x="110" y="122" text-anchor="middle" fill="#666" font-size="11">Foundry Agent Service | SRE Agent</text>
+  </g>
+
+  <!-- S4: AI Applications -->
+  <g transform="translate(880, 200)" filter="url(#shadow)">
+    <rect width="220" height="130" rx="12" fill="#fff" stroke="#7719AA" stroke-width="2.5"/>
+    <rect width="220" height="42" rx="12" fill="#7719AA"/>
+    <rect x="0" y="30" width="220" height="12" fill="#7719AA"/>
+    <text x="110" y="28" text-anchor="middle" fill="#fff" font-size="16" font-weight="700">S4</text>
+    <text x="110" y="65" text-anchor="middle" fill="#1a1a1a" font-size="14" font-weight="700">AI-Native</text>
+    <text x="110" y="83" text-anchor="middle" fill="#1a1a1a" font-size="14" font-weight="700">Applications</text>
+    <text x="110" y="108" text-anchor="middle" fill="#666" font-size="11">Foundry SDK | RHDH</text>
+    <text x="110" y="122" text-anchor="middle" fill="#666" font-size="11">Intelligent Workloads</text>
+  </g>
+
+  <!-- S7: Security & Governance -->
+  <g transform="translate(880, 430)" filter="url(#shadow)">
+    <rect width="220" height="130" rx="12" fill="#fff" stroke="#D83B01" stroke-width="2.5"/>
+    <rect width="220" height="42" rx="12" fill="#D83B01"/>
+    <rect x="0" y="30" width="220" height="12" fill="#D83B01"/>
+    <text x="110" y="28" text-anchor="middle" fill="#fff" font-size="16" font-weight="700">S7</text>
+    <text x="110" y="65" text-anchor="middle" fill="#1a1a1a" font-size="14" font-weight="700">Security &amp;</text>
+    <text x="110" y="83" text-anchor="middle" fill="#1a1a1a" font-size="14" font-weight="700">Governance</text>
+    <text x="110" y="108" text-anchor="middle" fill="#666" font-size="11">Purview | Content Safety</text>
+    <text x="110" y="122" text-anchor="middle" fill="#666" font-size="11">Defender for Cloud</text>
+  </g>
+
+  <!-- S3: App Modernization -->
+  <g transform="translate(480, 650)" filter="url(#shadow)">
+    <rect width="220" height="120" rx="12" fill="#fff" stroke="#107C10" stroke-width="2.5"/>
+    <rect width="220" height="42" rx="12" fill="#107C10"/>
+    <rect x="0" y="30" width="220" height="12" fill="#107C10"/>
+    <text x="110" y="28" text-anchor="middle" fill="#fff" font-size="16" font-weight="700">S3</text>
+    <text x="110" y="65" text-anchor="middle" fill="#1a1a1a" font-size="14" font-weight="700">App Modernization</text>
+    <text x="110" y="85" text-anchor="middle" fill="#666" font-size="11">AKS | ARO | RHDH</text>
+    <text x="110" y="100" text-anchor="middle" fill="#666" font-size="11">Platform Engineering</text>
+  </g>
+
+  <!-- ==================== PRIMARY FLOW ARROWS ==================== -->
+
+  <!-- S1 → S2: Platform Foundation -->
+  <line x1="300" y1="265" x2="476" y2="265" stroke="#0078D4" stroke-width="3" marker-end="url(#arrow-blue)"/>
+  <rect x="322" y="247" width="130" height="20" rx="4" fill="#fff" stroke="#0078D4" stroke-width="1" opacity="0.95"/>
+  <text x="387" y="261" text-anchor="middle" fill="#0078D4" font-size="10.5" font-weight="600">Platform Foundation</text>
+
+  <!-- S2 → S4: AI Infrastructure Ready -->
+  <line x1="700" y1="265" x2="876" y2="265" stroke="#7719AA" stroke-width="3" marker-end="url(#arrow-purple)"/>
+  <rect x="716" y="247" width="140" height="20" rx="4" fill="#fff" stroke="#7719AA" stroke-width="1" opacity="0.95"/>
+  <text x="786" y="261" text-anchor="middle" fill="#7719AA" font-size="10.5" font-weight="600">AI Infrastructure Ready</text>
+
+  <!-- S1 → S5: Copilot Synergy (vertical) -->
+  <line x1="190" y1="330" x2="190" y2="426" stroke="#0078D4" stroke-width="3" marker-end="url(#arrow-blue)"/>
+  <rect x="200" y="362" width="108" height="20" rx="4" fill="#fff" stroke="#0078D4" stroke-width="1" opacity="0.95"/>
+  <text x="254" y="376" text-anchor="middle" fill="#0078D4" font-size="10.5" font-weight="600">Copilot Synergy</text>
+
+  <!-- S5 → S6: Seat Expansion -->
+  <line x1="300" y1="495" x2="476" y2="495" stroke="#0078D4" stroke-width="3" marker-end="url(#arrow-blue)"/>
+  <rect x="328" y="477" width="110" height="20" rx="4" fill="#fff" stroke="#0078D4" stroke-width="1" opacity="0.95"/>
+  <text x="383" y="491" text-anchor="middle" fill="#0078D4" font-size="10.5" font-weight="600">Seat Expansion</text>
+
+  <!-- S6 → S2: Agent HQ Bridge (vertical up) -->
+  <line x1="590" y1="430" x2="590" y2="334" stroke="#0078D4" stroke-width="3" marker-end="url(#arrow-blue)"/>
+  <rect x="600" y="368" width="112" height="20" rx="4" fill="#fff" stroke="#0078D4" stroke-width="1" opacity="0.95"/>
+  <text x="656" y="382" text-anchor="middle" fill="#0078D4" font-size="10.5" font-weight="600">Agent HQ Bridge</text>
+
+  <!-- S4 → S7: AI Governance (vertical down) -->
+  <line x1="990" y1="330" x2="990" y2="426" stroke="#D83B01" stroke-width="3" marker-end="url(#arrow-orange)"/>
+  <rect x="1000" y="362" width="100" height="20" rx="4" fill="#fff" stroke="#D83B01" stroke-width="1" opacity="0.95"/>
+  <text x="1050" y="376" text-anchor="middle" fill="#D83B01" font-size="10.5" font-weight="600">AI Governance</text>
+
+  <!-- S6 → S7: Agent Governance -->
+  <line x1="700" y1="510" x2="876" y2="510" stroke="#D83B01" stroke-width="3" marker-end="url(#arrow-orange)"/>
+  <rect x="722" y="492" width="124" height="20" rx="4" fill="#fff" stroke="#D83B01" stroke-width="1" opacity="0.95"/>
+  <text x="784" y="506" text-anchor="middle" fill="#D83B01" font-size="10.5" font-weight="600">Agent Governance</text>
+
+  <!-- S7 → S3: Platform Needs -->
+  <path d="M 880 530 Q 750 610 700 680" fill="none" stroke="#107C10" stroke-width="3" marker-end="url(#arrow-green)"/>
+  <rect x="730" y="588" width="140" height="20" rx="4" fill="#fff" stroke="#107C10" stroke-width="1" opacity="0.95"/>
+  <text x="800" y="602" text-anchor="middle" fill="#107C10" font-size="10.5" font-weight="600">Platform Needs (S2+S7)</text>
+
+  <!-- ==================== S7 SECURITY INTEGRATION (dashed) ==================== -->
+
+  <!-- S7 ··> S1: GHAS -->
+  <path d="M 880 490 Q 540 490 300 310" fill="none" stroke="#D83B01" stroke-width="2" stroke-dasharray="8,4" marker-end="url(#arrow-gray)" opacity="0.6"/>
+  <rect x="505" y="404" width="55" height="18" rx="4" fill="#FFF4EC" stroke="#D83B01" stroke-width="1"/>
+  <text x="532" y="416" text-anchor="middle" fill="#D83B01" font-size="10" font-weight="600">GHAS</text>
+
+  <!-- S7 ··> S2: Defender -->
+  <path d="M 880 470 Q 780 400 700 330" fill="none" stroke="#D83B01" stroke-width="2" stroke-dasharray="8,4" marker-end="url(#arrow-gray)" opacity="0.6"/>
+  <rect x="753" y="393" width="72" height="18" rx="4" fill="#FFF4EC" stroke="#D83B01" stroke-width="1"/>
+  <text x="789" y="405" text-anchor="middle" fill="#D83B01" font-size="10" font-weight="600">Defender</text>
+
+  <!-- S7 ··> S4: Purview -->
+  <path d="M 990 430 Q 990 395 990 334" fill="none" stroke="#D83B01" stroke-width="2" stroke-dasharray="8,4" marker-end="url(#arrow-gray)" opacity="0.5"/>
+
+  <!-- S7 ··> S3: Platform Security -->
+  <path d="M 880 560 Q 750 650 700 690" fill="none" stroke="#D83B01" stroke-width="2" stroke-dasharray="8,4" opacity="0.4"/>
+
+  <!-- ==================== BOTTOM INFO BAR ==================== -->
+  <rect x="40" y="780" width="1280" height="28" rx="6" fill="#fff" filter="url(#shadow-sm)" opacity="0.85"/>
+  <text x="680" y="798" text-anchor="middle" fill="#888" font-size="11" font-weight="400">
+    Security Integration (S7) connects to all strategies: S1 (GHAS) | S2 (Defender + Foundry) | S3 (Platform Security) | S4 (AI Governance via Purview + Content Safety)
+  </text>
+
+  <!-- Microsoft logo hint -->
+  <text x="1320" y="798" text-anchor="end" fill="#bbb" font-size="10">AI Maturity Framework v2.3</text>
+
+</svg>
+</div>
+</body>
+</html>

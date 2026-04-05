@@ -1,0 +1,14 @@
+https://docs.github.com/en/billing/concepts/enterprise-billing/usage-based-licenses
+https://techcommunity.microsoft.com/blog/partnernews/new-metered-billing-for-github-enterprise-cloud-ghe-and-github-advanced-security/4198318
+https://learn.microsoft.com/en-us/rest/api/cost-management/retail-prices/azure-retail-prices
+https://docs.github.com/en/billing/concepts/product-billing/github-copilot-premium-requests
+https://docs.github.com/en/billing/reference/product-and-sku-names
+https://learn.microsoft.com/en-us/azure/sre-agent/billing
+https://azure.microsoft.com/en-us/pricing/details/sre-agent/?msockid=1acc4183d19d6e373a8557f8d0e66f03
+https://azure.microsoft.com/en-us/blog/agentic-devops-evolving-software-development-with-github-copilot-and-microsoft-azure/?msockid=1acc4183d19d6e373a8557f8d0e66f03
+https://github.blog/changelog/2025-11-18-unified-code-to-cloud-artifact-risk-visibility-with-microsoft-defender-for-cloud-now-in-public-preview/
+https://github.com/features/preview/runtime-context-signup
+https://devblogs.microsoft.com/all-things-azure/azure-devops-to-github-migration-playbook-unlocking-agentic-devops/
+https://learn.microsoft.com/en-us/azure/defender-for-cloud/agentless-code-scanning?source=recommendations
+https://learn.microsoft.com/en-us/rest/api/cost-management/retail-prices/azure-retail-prices
+https://azure.microsoft.com/en-us/blog/agentic-devops-evolving-software-development-with-github-copilot-and-microsoft-azure/?msockid=1acc4183d19d6e373a8557f8d0e66f03

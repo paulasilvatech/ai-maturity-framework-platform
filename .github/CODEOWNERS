@@ -1,0 +1,20 @@
+# Ownership rules — auto-assign reviewers on PRs
+
+# Default owner for everything
+* @paulanunes85 @paulasilvatech
+
+# AI primitives
+.github/agents/ @paulanunes85 @paulasilvatech
+.github/skills/ @paulanunes85 @paulasilvatech
+.github/prompts/ @paulanunes85 @paulasilvatech
+.github/instructions/ @paulanunes85 @paulasilvatech
+.github/copilot-instructions.md @paulanunes85 @paulasilvatech
+
+# MCP server
+mcp-servers/ @paulanunes85 @paulasilvatech
+
+# Workspace config
+AGENTS.md @paulanunes85 @paulasilvatech
+CLAUDE.md @paulanunes85 @paulasilvatech
+.vscode/ @paulanunes85 @paulasilvatech
+.claude/ @paulanunes85 @paulasilvatech

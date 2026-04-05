@@ -1,0 +1,93 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - generic [ref=e4]:
+        - img [ref=e6]
+        - generic [ref=e8]:
+          - generic [ref=e9]: AI Maturity
+          - generic [ref=e10]: Assessment Platform
+      - navigation [ref=e11]:
+        - link "Dashboard" [ref=e12] [cursor=pointer]:
+          - /url: /dashboard
+          - img [ref=e13]
+          - generic [ref=e18]: Dashboard
+        - link "Customers" [ref=e19] [cursor=pointer]:
+          - /url: /customers
+          - img [ref=e20]
+          - generic [ref=e25]: Customers
+        - link "Assessments" [ref=e26] [cursor=pointer]:
+          - /url: /assessments
+          - img [ref=e27]
+          - generic [ref=e30]: Assessments
+        - link "Framework" [ref=e31] [cursor=pointer]:
+          - /url: /framework
+          - img [ref=e32]
+          - generic [ref=e34]: Framework
+        - link "Settings" [ref=e35] [cursor=pointer]:
+          - /url: /settings
+          - img [ref=e36]
+          - generic [ref=e39]: Settings
+      - generic [ref=e40]:
+        - generic [ref=e41]:
+          - paragraph [ref=e42]: Paula Silva
+          - paragraph [ref=e43]: facilitator
+        - button "Logout" [ref=e44]:
+          - img [ref=e45]
+          - generic [ref=e48]: Logout
+    - main [ref=e49]:
+      - generic [ref=e51]:
+        - generic [ref=e52]:
+          - button [ref=e53] [cursor=pointer]:
+            - img [ref=e54]
+          - generic [ref=e56]:
+            - img [ref=e57]
+            - textbox "Search customers..." [ref=e60]
+        - generic [ref=e61]:
+          - button "Notifications" [ref=e62] [cursor=pointer]:
+            - img [ref=e63]
+          - generic [ref=e67]:
+            - generic [ref=e68]:
+              - paragraph [ref=e69]: Paula Silva
+              - paragraph [ref=e70]: facilitator
+            - generic [ref=e71]: PS
+      - generic [ref=e72]:
+        - generic [ref=e75]:
+          - generic [ref=e76]:
+            - generic [ref=e77]:
+              - heading "Customers" [level=1] [ref=e78]
+              - paragraph [ref=e79]: Manage and track AI maturity across your customer portfolio.
+            - generic [ref=e80]:
+              - button "Export List" [ref=e81] [cursor=pointer]:
+                - img [ref=e82]
+                - text: Export List
+              - button "Add Customer" [ref=e85] [cursor=pointer]:
+                - img [ref=e86]
+                - text: Add Customer
+          - generic [ref=e87]:
+            - generic [ref=e88]:
+              - img [ref=e89]
+              - textbox "Search by name, TPID..." [ref=e92]
+            - generic [ref=e93]:
+              - generic [ref=e94] [cursor=pointer]:
+                - img [ref=e95]
+                - combobox [ref=e98]:
+                  - option "All Regions" [selected]
+                  - option "LATAM"
+                  - option "North America"
+                  - option "Europe"
+              - button [ref=e99] [cursor=pointer]:
+                - img [ref=e100]
+          - generic [ref=e102]:
+            - img [ref=e104]
+            - heading "No customers found" [level=3] [ref=e108]
+            - paragraph [ref=e109]: Try adjusting your search or filters.
+        - generic [ref=e111]:
+          - generic [ref=e112]:
+            - generic [ref=e113]: AI
+            - generic [ref=e114]: AI Maturity Framework
+          - generic [ref=e115]:
+            - generic [ref=e116]: Methodology Guide
+            - generic [ref=e117]: Support
+            - generic [ref=e118]: Privacy Policy
+          - paragraph [ref=e119]: © 2026 Microsoft Americas Software GBB
+  - alert [ref=e120]

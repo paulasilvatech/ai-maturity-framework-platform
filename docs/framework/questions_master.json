@@ -1,0 +1,1494 @@
+{
+  "metadata": {
+    "version": "2.3",
+    "date": "2026-02-04",
+    "source": "Client Preparation Guide v2.2",
+    "author": "Paula Silva",
+    "total_questions": 171
+  },
+  "executive_discovery": {
+    "session": 1,
+    "name": "Executive Discovery & Landscape",
+    "duration": "2 hours",
+    "participants": "CTO, VP Engineering, Senior Leadership",
+    "categories": {
+      "strategic_context": {
+        "questions": [
+          {
+            "id": "EX-SC-Q1",
+            "question": "What are your top 3 business priorities for the next 12-18 months?",
+            "weight": 1.0,
+            "pe": false
+          },
+          {
+            "id": "EX-SC-Q2",
+            "question": "What is your vision for AI transformation in software delivery?",
+            "weight": 1.0,
+            "pe": false
+          },
+          {
+            "id": "EX-SC-Q3",
+            "question": "What are the main bottlenecks slowing down your software delivery today?",
+            "weight": 0.8,
+            "pe": false
+          },
+          {
+            "id": "EX-SC-Q4",
+            "question": "What triggered this assessment? What problem are you trying to solve?",
+            "weight": 0.8,
+            "pe": false
+          },
+          {
+            "id": "EX-SC-Q5",
+            "question": "What timeline do you envision for transformation initiatives?",
+            "weight": 0.5,
+            "pe": false
+          }
+        ]
+      },
+      "organizational_structure": {
+        "questions": [
+          {
+            "id": "EX-OS-Q1",
+            "question": "How many developers, DevOps engineers, and platform engineers do you have?",
+            "weight": 0.8,
+            "pe": false
+          },
+          {
+            "id": "EX-OS-Q2",
+            "question": "How are your engineering teams organized (by product, function, region)?",
+            "weight": 0.5,
+            "pe": false
+          },
+          {
+            "id": "EX-OS-Q3",
+            "question": "Do you have a dedicated Platform Engineering team? If so, how large?",
+            "weight": 1.0,
+            "pe": true
+          },
+          {
+            "id": "EX-OS-Q4",
+            "question": "What is the reporting structure for technology teams?",
+            "weight": 0.3,
+            "pe": false
+          }
+        ]
+      },
+      "current_state": {
+        "questions": [
+          {
+            "id": "EX-CS-Q1",
+            "question": "What development tools and platforms are currently in use?",
+            "weight": 0.5,
+            "pe": false
+          },
+          {
+            "id": "EX-CS-Q2",
+            "question": "Are there ongoing AI or digital transformation initiatives? What stage?",
+            "weight": 0.8,
+            "pe": false
+          },
+          {
+            "id": "EX-CS-Q3",
+            "question": "What budget has been allocated or is available for transformation?",
+            "weight": 0.8,
+            "pe": false
+          },
+          {
+            "id": "EX-CS-Q4",
+            "question": "Who are the key decision-makers for technology investments?",
+            "weight": 0.3,
+            "pe": false
+          }
+        ]
+      }
+    }
+  },
+  "pillars": [
+    {
+      "id": "P1",
+      "name": "Developer Productivity",
+      "session": 2,
+      "duration": "2 hours",
+      "participants": "Engineering Managers, Tech Leads, Senior Developers",
+      "capabilities": [
+        {
+          "id": "C1",
+          "name": "AI Coding Assistants & GitHub Copilot Adoption",
+          "weight": 3,
+          "pe_relevance": "MEDIUM",
+          "pe_marker": true,
+          "questions": [
+            {
+              "id": "P1-C1-Q1",
+              "question": "What percentage of developers have GitHub Copilot (or similar AI assistant) licenses?",
+              "weight": 1.0,
+              "pe": false,
+              "evidence": "License counts, adoption dashboards"
+            },
+            {
+              "id": "P1-C1-Q2",
+              "question": "How is Copilot usage measured and tracked? What metrics do you have?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "Usage reports, acceptance rate metrics"
+            },
+            {
+              "id": "P1-C1-Q3",
+              "question": "What is the average acceptance rate for Copilot suggestions?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "Copilot dashboard metrics"
+            },
+            {
+              "id": "P1-C1-Q4",
+              "question": "Are developers using Copilot Chat for documentation and explanations?",
+              "weight": 0.5,
+              "pe": false,
+              "evidence": "Chat usage statistics"
+            },
+            {
+              "id": "P1-C1-Q5",
+              "question": "Are there policies governing AI code generation (security, IP, quality)?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "Policy documents, guidelines"
+            },
+            {
+              "id": "P1-C1-Q6",
+              "question": "Have you measured productivity impact (lines of code, time saved)?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "Productivity reports"
+            },
+            {
+              "id": "P1-C1-Q7",
+              "question": "Is Copilot configured as a standard tool in development environments?",
+              "weight": 0.5,
+              "pe": true,
+              "evidence": "DevContainer configs, IDE settings"
+            }
+          ]
+        },
+        {
+          "id": "C2",
+          "name": "Development Environment Standardization",
+          "weight": 2,
+          "pe_relevance": "HIGH",
+          "pe_marker": true,
+          "questions": [
+            {
+              "id": "P1-C2-Q1",
+              "question": "Are standardized development environments (devcontainers/Codespaces) available?",
+              "weight": 1.0,
+              "pe": true,
+              "evidence": "Codespaces config, devcontainer.json"
+            },
+            {
+              "id": "P1-C2-Q2",
+              "question": "How quickly can a new developer start coding on a project? (minutes/hours/days)",
+              "weight": 1.0,
+              "pe": true,
+              "evidence": "Onboarding time metrics"
+            },
+            {
+              "id": "P1-C2-Q3",
+              "question": "What is the process to onboard a developer to a new repository?",
+              "weight": 0.5,
+              "pe": false,
+              "evidence": "Onboarding documentation"
+            },
+            {
+              "id": "P1-C2-Q4",
+              "question": "Is environment configuration managed centrally or per-project?",
+              "weight": 0.8,
+              "pe": true,
+              "evidence": "Config management approach"
+            },
+            {
+              "id": "P1-C2-Q5",
+              "question": "Are development environments version-controlled and reproducible?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "Git history of configs"
+            },
+            {
+              "id": "P1-C2-Q6",
+              "question": "Do developers experience 'works on my machine' issues frequently?",
+              "weight": 0.5,
+              "pe": false,
+              "evidence": "Developer surveys, incident reports"
+            }
+          ]
+        },
+        {
+          "id": "C3",
+          "name": "Code Review Automation & Quality",
+          "weight": 2,
+          "pe_relevance": "MEDIUM",
+          "pe_marker": false,
+          "questions": [
+            {
+              "id": "P1-C3-Q1",
+              "question": "What automated checks run on pull requests before review?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "PR checks configuration"
+            },
+            {
+              "id": "P1-C3-Q2",
+              "question": "How long do code reviews typically take? (hours/days)",
+              "weight": 1.0,
+              "pe": false,
+              "evidence": "PR metrics dashboard"
+            },
+            {
+              "id": "P1-C3-Q3",
+              "question": "What is the average PR cycle time from creation to merge?",
+              "weight": 1.0,
+              "pe": false,
+              "evidence": "PR analytics"
+            },
+            {
+              "id": "P1-C3-Q4",
+              "question": "Are AI tools used to assist code reviewers?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "AI review tool usage"
+            },
+            {
+              "id": "P1-C3-Q5",
+              "question": "What security scanning is integrated into the code review process?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "Security scan configs"
+            },
+            {
+              "id": "P1-C3-Q6",
+              "question": "Is there a defined SLA for code review completion?",
+              "weight": 0.5,
+              "pe": false,
+              "evidence": "SLA documentation"
+            }
+          ]
+        },
+        {
+          "id": "C4",
+          "name": "Testing & Test Generation",
+          "weight": 2,
+          "pe_relevance": "MEDIUM",
+          "pe_marker": false,
+          "questions": [
+            {
+              "id": "P1-C4-Q1",
+              "question": "What is the current test coverage percentage across codebases?",
+              "weight": 1.0,
+              "pe": false,
+              "evidence": "Coverage reports"
+            },
+            {
+              "id": "P1-C4-Q2",
+              "question": "Are AI tools used to generate test cases?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "AI test generation usage"
+            },
+            {
+              "id": "P1-C4-Q3",
+              "question": "How are integration and end-to-end tests managed?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "Test architecture docs"
+            },
+            {
+              "id": "P1-C4-Q4",
+              "question": "What is the test failure rate in CI/CD pipelines?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "Pipeline metrics"
+            },
+            {
+              "id": "P1-C4-Q5",
+              "question": "Are mutation testing or property-based testing practices in place?",
+              "weight": 0.5,
+              "pe": false,
+              "evidence": "Testing practices"
+            },
+            {
+              "id": "P1-C4-Q6",
+              "question": "How long does the full test suite take to execute?",
+              "weight": 0.5,
+              "pe": false,
+              "evidence": "Test execution time data"
+            }
+          ]
+        },
+        {
+          "id": "C5",
+          "name": "Knowledge Management & Documentation",
+          "weight": 2,
+          "pe_relevance": "HIGH",
+          "pe_marker": true,
+          "questions": [
+            {
+              "id": "P1-C5-Q1",
+              "question": "Is there a centralized developer portal or knowledge base?",
+              "weight": 1.0,
+              "pe": true,
+              "evidence": "Portal URL/screenshots"
+            },
+            {
+              "id": "P1-C5-Q2",
+              "question": "How is technical documentation maintained and updated?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "Doc maintenance process"
+            },
+            {
+              "id": "P1-C5-Q3",
+              "question": "Can developers find answers to questions without asking others?",
+              "weight": 0.8,
+              "pe": true,
+              "evidence": "Self-service metrics"
+            },
+            {
+              "id": "P1-C5-Q4",
+              "question": "Are AI tools used to search or generate documentation?",
+              "weight": 0.5,
+              "pe": false,
+              "evidence": "AI doc tools in use"
+            },
+            {
+              "id": "P1-C5-Q5",
+              "question": "What is the average time for a developer to find information for a task?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "Developer surveys"
+            },
+            {
+              "id": "P1-C5-Q6",
+              "question": "How often is documentation out of date or missing?",
+              "weight": 0.5,
+              "pe": false,
+              "evidence": "Doc freshness audits"
+            }
+          ]
+        },
+        {
+          "id": "C6",
+          "name": "Developer Experience & Cognitive Load",
+          "weight": 3,
+          "pe_relevance": "HIGH",
+          "pe_marker": true,
+          "questions": [
+            {
+              "id": "P1-C6-Q1",
+              "question": "How many different tools do developers need to interact with daily?",
+              "weight": 1.0,
+              "pe": true,
+              "evidence": "Tool inventory"
+            },
+            {
+              "id": "P1-C6-Q2",
+              "question": "Are common tasks automated through self-service capabilities?",
+              "weight": 1.0,
+              "pe": true,
+              "evidence": "Self-service catalog"
+            },
+            {
+              "id": "P1-C6-Q3",
+              "question": "What is the feedback from developer satisfaction/experience surveys?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "Survey results"
+            },
+            {
+              "id": "P1-C6-Q4",
+              "question": "How much time do developers spend on non-coding activities?",
+              "weight": 0.8,
+              "pe": true,
+              "evidence": "Time allocation data"
+            },
+            {
+              "id": "P1-C6-Q5",
+              "question": "What are the biggest frustrations developers report?",
+              "weight": 0.5,
+              "pe": false,
+              "evidence": "Feedback reports"
+            },
+            {
+              "id": "P1-C6-Q6",
+              "question": "Are there clear golden paths for common development patterns?",
+              "weight": 0.8,
+              "pe": true,
+              "evidence": "Golden path templates"
+            }
+          ]
+        },
+        {
+          "id": "C7",
+          "name": "Onboarding & Time to Productivity",
+          "weight": 2,
+          "pe_relevance": "HIGH",
+          "pe_marker": true,
+          "questions": [
+            {
+              "id": "P1-C7-Q1",
+              "question": "How long until a new developer makes their first meaningful commit?",
+              "weight": 1.0,
+              "pe": true,
+              "evidence": "Onboarding time data"
+            },
+            {
+              "id": "P1-C7-Q2",
+              "question": "Is the onboarding process self-service or does it require manual assistance?",
+              "weight": 1.0,
+              "pe": true,
+              "evidence": "Onboarding process"
+            },
+            {
+              "id": "P1-C7-Q3",
+              "question": "What resources are available for new team members?",
+              "weight": 0.5,
+              "pe": false,
+              "evidence": "Onboarding materials"
+            },
+            {
+              "id": "P1-C7-Q4",
+              "question": "Are there automated tutorials or guided workflows for new developers?",
+              "weight": 0.8,
+              "pe": true,
+              "evidence": "Tutorial systems"
+            },
+            {
+              "id": "P1-C7-Q5",
+              "question": "How is onboarding success measured?",
+              "weight": 0.5,
+              "pe": false,
+              "evidence": "Success metrics"
+            },
+            {
+              "id": "P1-C7-Q6",
+              "question": "What percentage of new hires complete onboarding within target time?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "Completion rates"
+            }
+          ]
+        },
+        {
+          "id": "C8",
+          "name": "Code Quality Metrics & Technical Debt",
+          "weight": 2,
+          "pe_relevance": "MEDIUM",
+          "pe_marker": false,
+          "questions": [
+            {
+              "id": "P1-C8-Q1",
+              "question": "What code quality metrics are tracked (complexity, maintainability, etc.)?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "Quality dashboard"
+            },
+            {
+              "id": "P1-C8-Q2",
+              "question": "How is technical debt identified and prioritized?",
+              "weight": 1.0,
+              "pe": false,
+              "evidence": "Debt tracking system"
+            },
+            {
+              "id": "P1-C8-Q3",
+              "question": "Are there automated quality gates that can block deployments?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "Gate configuration"
+            },
+            {
+              "id": "P1-C8-Q4",
+              "question": "What tools analyze code complexity and maintainability?",
+              "weight": 0.5,
+              "pe": false,
+              "evidence": "Tool inventory"
+            },
+            {
+              "id": "P1-C8-Q5",
+              "question": "Is there a systematic process for technical debt reduction?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "Debt reduction process"
+            },
+            {
+              "id": "P1-C8-Q6",
+              "question": "What percentage of sprint capacity is allocated to debt reduction?",
+              "weight": 0.5,
+              "pe": false,
+              "evidence": "Sprint allocation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P2",
+      "name": "DevOps Lifecycle",
+      "session": 3,
+      "duration": "2 hours",
+      "participants": "DevOps/SRE Leaders, Platform Engineers, Security Lead",
+      "capabilities": [
+        {
+          "id": "C1",
+          "name": "CI/CD Pipeline Automation",
+          "weight": 3,
+          "pe_relevance": "HIGH",
+          "pe_marker": true,
+          "questions": [
+            {
+              "id": "P2-C1-Q1",
+              "question": "Are CI/CD pipelines standardized across projects/teams?",
+              "weight": 1.0,
+              "pe": true,
+              "evidence": "Pipeline templates"
+            },
+            {
+              "id": "P2-C1-Q2",
+              "question": "What percentage of deployments are fully automated (no manual steps)?",
+              "weight": 1.0,
+              "pe": false,
+              "evidence": "Deployment metrics"
+            },
+            {
+              "id": "P2-C1-Q3",
+              "question": "Are reusable pipeline templates available for teams?",
+              "weight": 0.8,
+              "pe": true,
+              "evidence": "Template library"
+            },
+            {
+              "id": "P2-C1-Q4",
+              "question": "How long does a typical pipeline take from commit to production?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "Pipeline duration metrics"
+            },
+            {
+              "id": "P2-C1-Q5",
+              "question": "What CI/CD platform(s) are in use? (GitHub Actions, Jenkins, Azure DevOps, etc.)",
+              "weight": 0.3,
+              "pe": false,
+              "evidence": "Platform inventory"
+            },
+            {
+              "id": "P2-C1-Q6",
+              "question": "What triggers deployments? (on-commit, scheduled, manual approval)",
+              "weight": 0.5,
+              "pe": false,
+              "evidence": "Deployment triggers"
+            }
+          ]
+        },
+        {
+          "id": "C2",
+          "name": "Test Automation & Quality Gates",
+          "weight": 3,
+          "pe_relevance": "HIGH",
+          "pe_marker": false,
+          "questions": [
+            {
+              "id": "P2-C2-Q1",
+              "question": "What types of automated tests run in pipelines? (unit, integration, e2e, security)",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "Test configuration"
+            },
+            {
+              "id": "P2-C2-Q2",
+              "question": "Are quality gates enforced before deployment can proceed?",
+              "weight": 1.0,
+              "pe": false,
+              "evidence": "Gate configuration"
+            },
+            {
+              "id": "P2-C2-Q3",
+              "question": "What is the pass/fail rate for pipeline tests?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "Test metrics"
+            },
+            {
+              "id": "P2-C2-Q4",
+              "question": "How are flaky tests identified and managed?",
+              "weight": 0.5,
+              "pe": false,
+              "evidence": "Flaky test tracking"
+            },
+            {
+              "id": "P2-C2-Q5",
+              "question": "Is there test impact analysis to run only relevant tests for changes?",
+              "weight": 0.5,
+              "pe": false,
+              "evidence": "Test impact analysis"
+            }
+          ]
+        },
+        {
+          "id": "C3",
+          "name": "Security Scanning & Compliance",
+          "weight": 3,
+          "pe_relevance": "HIGH",
+          "pe_marker": true,
+          "questions": [
+            {
+              "id": "P2-C3-Q1",
+              "question": "What security scanning tools are integrated in CI/CD? (SAST, DAST, SCA)",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "Security tools inventory"
+            },
+            {
+              "id": "P2-C3-Q2",
+              "question": "Is GitHub Advanced Security deployed? What features are enabled?",
+              "weight": 1.0,
+              "pe": true,
+              "evidence": "GHAS configuration"
+            },
+            {
+              "id": "P2-C3-Q3",
+              "question": "How are security vulnerabilities prioritized and tracked?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "Vulnerability management"
+            },
+            {
+              "id": "P2-C3-Q4",
+              "question": "Are security policies enforced automatically in pipelines?",
+              "weight": 0.8,
+              "pe": true,
+              "evidence": "Policy automation"
+            },
+            {
+              "id": "P2-C3-Q5",
+              "question": "What is the average time to remediate critical vulnerabilities?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "Remediation metrics"
+            },
+            {
+              "id": "P2-C3-Q6",
+              "question": "Is secrets scanning enabled to prevent credential exposure?",
+              "weight": 0.5,
+              "pe": false,
+              "evidence": "Secrets scanning config"
+            }
+          ]
+        },
+        {
+          "id": "C4",
+          "name": "Release Management & Deployment",
+          "weight": 3,
+          "pe_relevance": "HIGH",
+          "pe_marker": true,
+          "questions": [
+            {
+              "id": "P2-C4-Q1",
+              "question": "How are releases planned and executed?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "Release process docs"
+            },
+            {
+              "id": "P2-C4-Q2",
+              "question": "Are release processes standardized and templated?",
+              "weight": 1.0,
+              "pe": true,
+              "evidence": "Release templates"
+            },
+            {
+              "id": "P2-C4-Q3",
+              "question": "What rollback mechanisms are in place?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "Rollback procedures"
+            },
+            {
+              "id": "P2-C4-Q4",
+              "question": "Are feature flags used for progressive delivery?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "Feature flag usage"
+            },
+            {
+              "id": "P2-C4-Q5",
+              "question": "How is release success/failure measured?",
+              "weight": 0.5,
+              "pe": false,
+              "evidence": "Release metrics"
+            },
+            {
+              "id": "P2-C4-Q6",
+              "question": "Are there deployment freezes or blackout periods?",
+              "weight": 0.3,
+              "pe": false,
+              "evidence": "Deployment policies"
+            }
+          ]
+        },
+        {
+          "id": "C5",
+          "name": "Observability & Monitoring",
+          "weight": 2,
+          "pe_relevance": "MEDIUM",
+          "pe_marker": false,
+          "questions": [
+            {
+              "id": "P2-C5-Q1",
+              "question": "What monitoring tools are in use? (Prometheus, Grafana, Datadog, Azure Monitor)",
+              "weight": 0.5,
+              "pe": false,
+              "evidence": "Tool inventory"
+            },
+            {
+              "id": "P2-C5-Q2",
+              "question": "Is distributed tracing implemented?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "Tracing configuration"
+            },
+            {
+              "id": "P2-C5-Q3",
+              "question": "Are logs aggregated centrally and searchable?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "Logging infrastructure"
+            },
+            {
+              "id": "P2-C5-Q4",
+              "question": "How are alerts configured and managed?",
+              "weight": 0.5,
+              "pe": false,
+              "evidence": "Alert configuration"
+            },
+            {
+              "id": "P2-C5-Q5",
+              "question": "Is there AIOps or ML-based anomaly detection?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "AIOps tools"
+            },
+            {
+              "id": "P2-C5-Q6",
+              "question": "What is the mean time to detect (MTTD) for issues?",
+              "weight": 1.0,
+              "pe": false,
+              "evidence": "MTTD metrics"
+            }
+          ]
+        },
+        {
+          "id": "C6",
+          "name": "Incident Response & Management",
+          "weight": 2,
+          "pe_relevance": "MEDIUM",
+          "pe_marker": false,
+          "questions": [
+            {
+              "id": "P2-C6-Q1",
+              "question": "What is the incident response process?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "IRP documentation"
+            },
+            {
+              "id": "P2-C6-Q2",
+              "question": "Are runbooks documented and easily accessible?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "Runbook examples"
+            },
+            {
+              "id": "P2-C6-Q3",
+              "question": "How are post-mortems conducted and lessons learned tracked?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "Post-mortem samples"
+            },
+            {
+              "id": "P2-C6-Q4",
+              "question": "What is the mean time to resolve (MTTR) for incidents?",
+              "weight": 1.0,
+              "pe": false,
+              "evidence": "MTTR metrics"
+            },
+            {
+              "id": "P2-C6-Q5",
+              "question": "Are AI tools used for incident diagnosis?",
+              "weight": 0.5,
+              "pe": false,
+              "evidence": "AI incident tools"
+            },
+            {
+              "id": "P2-C6-Q6",
+              "question": "Is there an on-call rotation system?",
+              "weight": 0.3,
+              "pe": false,
+              "evidence": "On-call schedule"
+            }
+          ]
+        },
+        {
+          "id": "C7",
+          "name": "Infrastructure as Code & Automation",
+          "weight": 2,
+          "pe_relevance": "HIGH",
+          "pe_marker": true,
+          "questions": [
+            {
+              "id": "P2-C7-Q1",
+              "question": "What percentage of infrastructure is defined as code?",
+              "weight": 1.0,
+              "pe": true,
+              "evidence": "IaC coverage"
+            },
+            {
+              "id": "P2-C7-Q2",
+              "question": "Is infrastructure provisioning available as self-service?",
+              "weight": 1.0,
+              "pe": true,
+              "evidence": "Self-service portal"
+            },
+            {
+              "id": "P2-C7-Q3",
+              "question": "Are GitOps practices implemented?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "GitOps workflows"
+            },
+            {
+              "id": "P2-C7-Q4",
+              "question": "Are infrastructure templates/modules available for reuse?",
+              "weight": 0.8,
+              "pe": true,
+              "evidence": "IaC module library"
+            },
+            {
+              "id": "P2-C7-Q5",
+              "question": "How is infrastructure drift detected and corrected?",
+              "weight": 0.5,
+              "pe": false,
+              "evidence": "Drift detection tools"
+            },
+            {
+              "id": "P2-C7-Q6",
+              "question": "What IaC tools are in use? (Terraform, Pulumi, Bicep, ARM)",
+              "weight": 0.3,
+              "pe": false,
+              "evidence": "Tool inventory"
+            }
+          ]
+        },
+        {
+          "id": "C8",
+          "name": "DORA Metrics & Performance",
+          "weight": 2,
+          "pe_relevance": "MEDIUM",
+          "pe_marker": false,
+          "questions": [
+            {
+              "id": "P2-C8-Q1",
+              "question": "Are all four DORA metrics tracked? (DF, LTC, CFR, MTTR)",
+              "weight": 1.0,
+              "pe": false,
+              "evidence": "DORA dashboard"
+            },
+            {
+              "id": "P2-C8-Q2",
+              "question": "How are metrics collected\u2014manually or automatically?",
+              "weight": 0.5,
+              "pe": false,
+              "evidence": "Collection method"
+            },
+            {
+              "id": "P2-C8-Q3",
+              "question": "Are metrics visible to teams and used for improvement decisions?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "Metrics visibility"
+            },
+            {
+              "id": "P2-C8-Q4",
+              "question": "What targets have been set for each metric?",
+              "weight": 0.5,
+              "pe": false,
+              "evidence": "Target documentation"
+            },
+            {
+              "id": "P2-C8-Q5",
+              "question": "How often are metrics reviewed?",
+              "weight": 0.3,
+              "pe": false,
+              "evidence": "Review cadence"
+            }
+          ]
+        },
+        {
+          "id": "C9",
+          "name": "Agentic DevOps & SRE Automation",
+          "weight": 2,
+          "pe_relevance": "HIGH",
+          "pe_marker": true,
+          "questions": [
+            {
+              "id": "P2-C9-Q1",
+              "question": "Are AI agents used for DevOps/SRE automation?",
+              "weight": 1.0,
+              "pe": true,
+              "evidence": "AI agent inventory"
+            },
+            {
+              "id": "P2-C9-Q2",
+              "question": "What tasks are automated through AI/ML?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "Automation list"
+            },
+            {
+              "id": "P2-C9-Q3",
+              "question": "Is there a roadmap for AI-powered automation adoption?",
+              "weight": 0.8,
+              "pe": true,
+              "evidence": "Roadmap document"
+            },
+            {
+              "id": "P2-C9-Q4",
+              "question": "How is agent behavior monitored and governed?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "Governance framework"
+            },
+            {
+              "id": "P2-C9-Q5",
+              "question": "What human oversight exists for autonomous actions?",
+              "weight": 0.5,
+              "pe": false,
+              "evidence": "Oversight process"
+            }
+          ]
+        },
+        {
+          "id": "C10",
+          "name": "Deployment Frequency & Velocity",
+          "weight": 2,
+          "pe_relevance": "MEDIUM",
+          "pe_marker": false,
+          "questions": [
+            {
+              "id": "P2-C10-Q1",
+              "question": "How often are deployments made to production? (per day/week/month)",
+              "weight": 1.0,
+              "pe": false,
+              "evidence": "Deployment logs"
+            },
+            {
+              "id": "P2-C10-Q2",
+              "question": "What blocks more frequent deployments?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "Blocker analysis"
+            },
+            {
+              "id": "P2-C10-Q3",
+              "question": "Are there deployment freezes or blackout periods?",
+              "weight": 0.3,
+              "pe": false,
+              "evidence": "Freeze policies"
+            },
+            {
+              "id": "P2-C10-Q4",
+              "question": "How is deployment velocity measured and tracked?",
+              "weight": 0.5,
+              "pe": false,
+              "evidence": "Velocity metrics"
+            },
+            {
+              "id": "P2-C10-Q5",
+              "question": "What is the target deployment frequency?",
+              "weight": 0.5,
+              "pe": false,
+              "evidence": "Target documentation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P3",
+      "name": "Application Platform",
+      "session": 4,
+      "duration": "2 hours",
+      "participants": "Platform Team Lead, AI/ML Engineers, Solutions Architects",
+      "capabilities": [
+        {
+          "id": "C1",
+          "name": "Cloud Architecture & Infrastructure",
+          "weight": 2,
+          "pe_relevance": "HIGH",
+          "pe_marker": false,
+          "questions": [
+            {
+              "id": "P3-C1-Q1",
+              "question": "What percentage of workloads are cloud-native vs. lift-and-shift?",
+              "weight": 1.0,
+              "pe": false,
+              "evidence": "Workload inventory"
+            },
+            {
+              "id": "P3-C1-Q2",
+              "question": "Are containers (Docker/Kubernetes) in use? What percentage of workloads?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "Container metrics"
+            },
+            {
+              "id": "P3-C1-Q3",
+              "question": "Is there a multi-cloud or hybrid cloud strategy?",
+              "weight": 0.5,
+              "pe": false,
+              "evidence": "Cloud strategy doc"
+            },
+            {
+              "id": "P3-C1-Q4",
+              "question": "Are serverless patterns adopted where appropriate?",
+              "weight": 0.5,
+              "pe": false,
+              "evidence": "Serverless usage"
+            },
+            {
+              "id": "P3-C1-Q5",
+              "question": "What cloud provider(s) are used? (Azure, AWS, GCP)",
+              "weight": 0.3,
+              "pe": false,
+              "evidence": "Cloud contracts"
+            }
+          ]
+        },
+        {
+          "id": "C2",
+          "name": "Platform Engineering & Internal Developer Portal",
+          "weight": 3,
+          "pe_relevance": "CRITICAL",
+          "pe_marker": true,
+          "questions": [
+            {
+              "id": "P3-C2-Q1",
+              "question": "Is there a dedicated Platform Engineering team? How large?",
+              "weight": 1.0,
+              "pe": true,
+              "evidence": "Team org chart"
+            },
+            {
+              "id": "P3-C2-Q2",
+              "question": "Is an Internal Developer Portal (IDP) implemented?",
+              "weight": 1.0,
+              "pe": true,
+              "evidence": "IDP screenshots"
+            },
+            {
+              "id": "P3-C2-Q3",
+              "question": "What golden paths/templates are available to developers?",
+              "weight": 0.8,
+              "pe": true,
+              "evidence": "Golden path templates"
+            },
+            {
+              "id": "P3-C2-Q4",
+              "question": "How do developers consume platform services?",
+              "weight": 0.8,
+              "pe": true,
+              "evidence": "Service catalog"
+            },
+            {
+              "id": "P3-C2-Q5",
+              "question": "Is the platform treated as a product with internal users/customers?",
+              "weight": 0.8,
+              "pe": true,
+              "evidence": "Product approach"
+            },
+            {
+              "id": "P3-C2-Q6",
+              "question": "What self-service capabilities are available to developers?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "Self-service catalog"
+            }
+          ]
+        },
+        {
+          "id": "C3",
+          "name": "AI/ML Operations (MLOps)",
+          "weight": 3,
+          "pe_relevance": "HIGH",
+          "pe_marker": true,
+          "questions": [
+            {
+              "id": "P3-C3-Q1",
+              "question": "Are machine learning models deployed in production?",
+              "weight": 1.0,
+              "pe": false,
+              "evidence": "ML model inventory"
+            },
+            {
+              "id": "P3-C3-Q2",
+              "question": "Is there standardized MLOps infrastructure?",
+              "weight": 1.0,
+              "pe": true,
+              "evidence": "MLOps platform"
+            },
+            {
+              "id": "P3-C3-Q3",
+              "question": "How are models versioned and registered?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "Model registry"
+            },
+            {
+              "id": "P3-C3-Q4",
+              "question": "What monitoring exists for model performance and drift?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "Model monitoring"
+            },
+            {
+              "id": "P3-C3-Q5",
+              "question": "Are LLM/generative AI models deployed?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "GenAI inventory"
+            },
+            {
+              "id": "P3-C3-Q6",
+              "question": "What MLOps platforms are in use? (Azure ML, MLflow, Kubeflow)",
+              "weight": 0.3,
+              "pe": false,
+              "evidence": "Platform inventory"
+            }
+          ]
+        },
+        {
+          "id": "C4",
+          "name": "Model Evaluation & AI Safety",
+          "weight": 3,
+          "pe_relevance": "HIGH",
+          "pe_marker": true,
+          "questions": [
+            {
+              "id": "P3-C4-Q1",
+              "question": "How are AI models evaluated before production deployment?",
+              "weight": 1.0,
+              "pe": false,
+              "evidence": "Evaluation process"
+            },
+            {
+              "id": "P3-C4-Q2",
+              "question": "Are model evaluation standards and benchmarks defined?",
+              "weight": 0.8,
+              "pe": true,
+              "evidence": "Evaluation standards"
+            },
+            {
+              "id": "P3-C4-Q3",
+              "question": "Is bias testing performed on models?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "Bias testing results"
+            },
+            {
+              "id": "P3-C4-Q4",
+              "question": "What AI safety practices are in place?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "Safety practices"
+            },
+            {
+              "id": "P3-C4-Q5",
+              "question": "Are there AI governance policies?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "Governance policy"
+            },
+            {
+              "id": "P3-C4-Q6",
+              "question": "Is AI red teaming conducted?",
+              "weight": 0.5,
+              "pe": false,
+              "evidence": "Red team reports"
+            }
+          ]
+        },
+        {
+          "id": "C5",
+          "name": "RAG Systems & Knowledge Retrieval",
+          "weight": 2,
+          "pe_relevance": "MEDIUM",
+          "pe_marker": false,
+          "questions": [
+            {
+              "id": "P3-C5-Q1",
+              "question": "Are Retrieval-Augmented Generation (RAG) systems implemented?",
+              "weight": 1.0,
+              "pe": false,
+              "evidence": "RAG implementation"
+            },
+            {
+              "id": "P3-C5-Q2",
+              "question": "What vector databases are in use?",
+              "weight": 0.5,
+              "pe": false,
+              "evidence": "Vector DB info"
+            },
+            {
+              "id": "P3-C5-Q3",
+              "question": "How is enterprise data made searchable by AI?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "Data indexing"
+            },
+            {
+              "id": "P3-C5-Q4",
+              "question": "What is the accuracy/relevance of RAG responses?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "Accuracy metrics"
+            },
+            {
+              "id": "P3-C5-Q5",
+              "question": "Are there plans to expand AI knowledge systems?",
+              "weight": 0.3,
+              "pe": false,
+              "evidence": "Expansion roadmap"
+            }
+          ]
+        },
+        {
+          "id": "C6",
+          "name": "AI Agents & Orchestration",
+          "weight": 3,
+          "pe_relevance": "HIGH",
+          "pe_marker": true,
+          "questions": [
+            {
+              "id": "P3-C6-Q1",
+              "question": "Are AI agents deployed in any workflows?",
+              "weight": 1.0,
+              "pe": false,
+              "evidence": "Agent inventory"
+            },
+            {
+              "id": "P3-C6-Q2",
+              "question": "Is there infrastructure for agent orchestration?",
+              "weight": 1.0,
+              "pe": true,
+              "evidence": "Orchestration platform"
+            },
+            {
+              "id": "P3-C6-Q3",
+              "question": "What frameworks are used for agent development? (Semantic Kernel, LangChain, AutoGen)",
+              "weight": 0.5,
+              "pe": false,
+              "evidence": "Framework inventory"
+            },
+            {
+              "id": "P3-C6-Q4",
+              "question": "How are agents governed and monitored?",
+              "weight": 0.8,
+              "pe": true,
+              "evidence": "Governance framework"
+            },
+            {
+              "id": "P3-C6-Q5",
+              "question": "What is the roadmap for agent adoption?",
+              "weight": 0.5,
+              "pe": false,
+              "evidence": "Agent roadmap"
+            }
+          ]
+        },
+        {
+          "id": "C7",
+          "name": "Data Management & Governance",
+          "weight": 2,
+          "pe_relevance": "MEDIUM",
+          "pe_marker": false,
+          "questions": [
+            {
+              "id": "P3-C7-Q1",
+              "question": "How is data cataloged and discovered?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "Data catalog"
+            },
+            {
+              "id": "P3-C7-Q2",
+              "question": "What data governance policies are enforced?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "Governance policies"
+            },
+            {
+              "id": "P3-C7-Q3",
+              "question": "Are data quality metrics tracked?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "Quality metrics"
+            },
+            {
+              "id": "P3-C7-Q4",
+              "question": "Is there a data mesh or centralized data platform approach?",
+              "weight": 0.5,
+              "pe": false,
+              "evidence": "Architecture docs"
+            },
+            {
+              "id": "P3-C7-Q5",
+              "question": "How is data lineage tracked?",
+              "weight": 0.5,
+              "pe": false,
+              "evidence": "Lineage tools"
+            }
+          ]
+        },
+        {
+          "id": "C8",
+          "name": "API Management & Service Mesh",
+          "weight": 2,
+          "pe_relevance": "HIGH",
+          "pe_marker": true,
+          "questions": [
+            {
+              "id": "P3-C8-Q1",
+              "question": "Is there centralized API management?",
+              "weight": 1.0,
+              "pe": false,
+              "evidence": "API gateway"
+            },
+            {
+              "id": "P3-C8-Q2",
+              "question": "Are API standards and templates available?",
+              "weight": 0.8,
+              "pe": true,
+              "evidence": "API standards"
+            },
+            {
+              "id": "P3-C8-Q3",
+              "question": "Is a service mesh (Istio, Linkerd) deployed?",
+              "weight": 0.5,
+              "pe": false,
+              "evidence": "Service mesh"
+            },
+            {
+              "id": "P3-C8-Q4",
+              "question": "How do developers publish and discover APIs?",
+              "weight": 0.8,
+              "pe": true,
+              "evidence": "API catalog"
+            },
+            {
+              "id": "P3-C8-Q5",
+              "question": "What API governance policies exist?",
+              "weight": 0.5,
+              "pe": false,
+              "evidence": "Governance docs"
+            }
+          ]
+        },
+        {
+          "id": "C9",
+          "name": "Disaster Recovery & Business Continuity",
+          "weight": 2,
+          "pe_relevance": "MEDIUM",
+          "pe_marker": false,
+          "questions": [
+            {
+              "id": "P3-C9-Q1",
+              "question": "What are the defined RTO and RPO targets?",
+              "weight": 1.0,
+              "pe": false,
+              "evidence": "RTO/RPO documentation"
+            },
+            {
+              "id": "P3-C9-Q2",
+              "question": "How often is disaster recovery tested?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "DR test results"
+            },
+            {
+              "id": "P3-C9-Q3",
+              "question": "Is failover automated or manual?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "Failover process"
+            },
+            {
+              "id": "P3-C9-Q4",
+              "question": "What backup strategies are in place?",
+              "weight": 0.5,
+              "pe": false,
+              "evidence": "Backup configuration"
+            },
+            {
+              "id": "P3-C9-Q5",
+              "question": "Are there multi-region deployment capabilities?",
+              "weight": 0.5,
+              "pe": false,
+              "evidence": "Multi-region setup"
+            }
+          ]
+        },
+        {
+          "id": "C10",
+          "name": "Cost Optimization & FinOps",
+          "weight": 2,
+          "pe_relevance": "MEDIUM",
+          "pe_marker": true,
+          "questions": [
+            {
+              "id": "P3-C10-Q1",
+              "question": "How are cloud costs tracked and allocated?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "Cost reports"
+            },
+            {
+              "id": "P3-C10-Q2",
+              "question": "Is cost visibility available to development teams?",
+              "weight": 0.8,
+              "pe": true,
+              "evidence": "Cost dashboards"
+            },
+            {
+              "id": "P3-C10-Q3",
+              "question": "Are FinOps practices implemented?",
+              "weight": 0.8,
+              "pe": false,
+              "evidence": "FinOps process"
+            },
+            {
+              "id": "P3-C10-Q4",
+              "question": "What cost optimization actions have been taken?",
+              "weight": 0.5,
+              "pe": false,
+              "evidence": "Optimization history"
+            },
+            {
+              "id": "P3-C10-Q5",
+              "question": "Are there AI tools for cost prediction/optimization?",
+              "weight": 0.5,
+              "pe": false,
+              "evidence": "AI cost tools"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

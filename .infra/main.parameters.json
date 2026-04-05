@@ -1,0 +1,33 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "environmentName": {
+      "value": "${AZURE_ENV_NAME}"
+    },
+    "location": {
+      "value": "${AZURE_LOCATION}"
+    },
+    "databaseUrl": {
+      "value": "${DATABASE_URL}"
+    },
+    "postgresHost": {
+      "value": "${POSTGRES_HOST}"
+    },
+    "postgresDatabase": {
+      "value": "${POSTGRES_DATABASE}"
+    },
+    "postgresUser": {
+      "value": "${POSTGRES_USER}"
+    },
+    "postgresPassword": {
+      "value": "${POSTGRES_PASSWORD}"
+    },
+    "postgresAdminLogin": {
+      "value": "${POSTGRES_ADMIN_LOGIN}"
+    },
+    "postgresAdminPassword": {
+      "value": "${POSTGRES_ADMIN_PASSWORD}"
+    }
+  }
+}

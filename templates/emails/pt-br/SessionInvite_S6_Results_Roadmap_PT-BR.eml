@@ -1,0 +1,181 @@
+From: Paula Silva <paulanunes@microsoft.com>
+To:
+Subject: 📅 AI Maturity Assessment | Sessão 6: Resultados e Roadmap de Transformação - [DATE]
+X-Unsent: 1
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sessão 6 - Resultados e Roadmap</title>
+</head>
+<body style="margin: 0; padding: 0; font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif; background-color: #f5f5f5;">
+    <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color: #f5f5f5;">
+        <tr>
+            <td style="padding: 40px 20px;">
+                <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="650" style="margin: 0 auto; background-color: #ffffff; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+
+                                        <!-- Header -->
+                    <tr>
+                        <td style="background-color: #D83B01; padding: 40px 40px 30px 40px;">
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                <tr>
+                                    <td>
+                                        <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin-bottom: 20px;">
+                                            <tr>
+                                                <td style="vertical-align: middle;">
+                                                    <img src="https://raw.githubusercontent.com/paulasilvatech/Agentic-DevOps-Workshop/main/images/logo-msft-github-white.png" alt="Microsoft + GitHub" width="80" height="36" style="display: block;">
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        <h1 style="margin: 0 0 10px 0; color: #ffffff; font-size: 32px; font-weight: 700; line-height: 1.2;">
+                                            AI Maturity Assessment
+                                        </h1>
+                                        <p style="margin: 0; color: #ffffff; font-size: 18px; font-weight: 300;">
+                                            Sessão 6: Resultados e Roadmap
+                                        </p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <!-- Event Details -->
+                    <tr>
+                        <td style="background-color: #D83B01; padding: 15px 40px;">
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                <tr>
+                                    <td style="text-align: center; padding: 0 15px;">
+                                        <p style="margin: 0 0 3px 0; color: rgba(255,255,255,0.9); font-size: 11px; text-transform: uppercase;">📅 Data</p>
+                                        <p style="margin: 0; color: #ffffff; font-size: 14px; font-weight: 600;">[DATE]</p>
+                                    </td>
+                                    <td style="text-align: center; padding: 0 15px; border-left: 1px solid rgba(255,255,255,0.3); border-right: 1px solid rgba(255,255,255,0.3);">
+                                        <p style="margin: 0 0 3px 0; color: rgba(255,255,255,0.9); font-size: 11px; text-transform: uppercase;">⏰ Horário</p>
+                                        <p style="margin: 0; color: #ffffff; font-size: 14px; font-weight: 600;">[TIME] ([TIMEZONE])</p>
+                                    </td>
+                                    <td style="text-align: center; padding: 0 15px;">
+                                        <p style="margin: 0 0 3px 0; color: rgba(255,255,255,0.9); font-size: 11px; text-transform: uppercase;">⏱️ Duração</p>
+                                        <p style="margin: 0; color: #ffffff; font-size: 14px; font-weight: 600;">2 Horas</p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <!-- Main Content -->
+                    <tr>
+                        <td style="padding: 35px 40px;">
+                            <p style="margin: 0 0 20px 0; color: #333333; font-size: 16px; line-height: 1.6;">
+                                Prezado(a) [NOME_CLIENTE],
+                            </p>
+
+                            <p style="margin: 0 0 20px 0; color: #333333; font-size: 16px; line-height: 1.6;">
+                                🎉 Chegamos à <strong>sessão final</strong> do AI Maturity Assessment! Neste momento crucial, apresentaremos os resultados consolidados e o <strong>Roadmap de Transformação</strong> personalizado para sua organização.
+                            </p>
+
+                            <!-- Session Highlights -->
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="margin-bottom: 25px; background-color: #fff9e6; border-radius: 8px; border-left: 4px solid #FFB900;">
+                                <tr>
+                                    <td style="padding: 20px;">
+                                        <p style="margin: 0 0 12px 0; color: #D83B01; font-size: 14px; font-weight: 700; text-transform: uppercase;">
+                                            🏆 O Que Será Apresentado:
+                                        </p>
+                                        <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                            <tr><td style="padding: 6px 0; color: #333333; font-size: 14px;">📊 <strong>Scorecard de Maturidade:</strong> Pontuação detalhada por pilar e capability</td></tr>
+                                            <tr><td style="padding: 6px 0; color: #333333; font-size: 14px;">📈 <strong>Gap Analysis:</strong> Distância entre estado atual e objetivo</td></tr>
+                                            <tr><td style="padding: 6px 0; color: #333333; font-size: 14px;">🎯 <strong>7 Estratégias Priorizadas:</strong> S1-S7 com impacto mapeado</td></tr>
+                                            <tr><td style="padding: 6px 0; color: #333333; font-size: 14px;">⚡ <strong>Quick Wins:</strong> Ganhos rápidos de alto impacto</td></tr>
+                                            <tr><td style="padding: 6px 0; color: #333333; font-size: 14px;">🗺️ <strong>Roadmap de Transformação:</strong> Plano de 12-24 meses</td></tr>
+                                            <tr><td style="padding: 6px 0; color: #333333; font-size: 14px;">💰 <strong>Business Case:</strong> ROI projetado e investimentos</td></tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+
+                            <!-- Agenda -->
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="margin-bottom: 25px; border: 1px solid #e1e4e8; border-radius: 8px;">
+                                <tr>
+                                    <td style="background-color: #0078D4; padding: 12px 20px; border-radius: 8px 8px 0 0;">
+                                        <p style="margin: 0; color: #ffffff; font-size: 14px; font-weight: 700;">📋 Agenda da Sessão Final</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="padding: 15px 20px;">
+                                        <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                            <tr><td style="padding: 8px 0; color: #333333; font-size: 14px; border-bottom: 1px solid #f0f0f0;"><strong>0:00-0:30</strong> - Apresentação do Scorecard de Maturidade</td></tr>
+                                            <tr><td style="padding: 8px 0; color: #333333; font-size: 14px; border-bottom: 1px solid #f0f0f0;"><strong>0:30-1:00</strong> - Gap Analysis e Benchmark Setorial</td></tr>
+                                            <tr><td style="padding: 8px 0; color: #333333; font-size: 14px; border-bottom: 1px solid #f0f0f0;"><strong>1:00-1:30</strong> - Roadmap de Transformação e Quick Wins</td></tr>
+                                            <tr><td style="padding: 8px 0; color: #333333; font-size: 14px; border-bottom: 1px solid #f0f0f0;"><strong>1:30-1:50</strong> - Business Case e Próximos Passos</td></tr>
+                                            <tr><td style="padding: 8px 0; color: #333333; font-size: 14px;"><strong>1:50-2:00</strong> - Q&A e Encerramento</td></tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+
+                            <!-- Important Note -->
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="margin-bottom: 25px; background-color: #f0f6fc; border-radius: 8px;">
+                                <tr>
+                                    <td style="padding: 20px; text-align: center;">
+                                        <p style="margin: 0 0 10px 0; color: #0078D4; font-size: 14px; font-weight: 700;">
+                                            💡 Recomendação
+                                        </p>
+                                        <p style="margin: 0; color: #333333; font-size: 14px; line-height: 1.5;">
+                                            Sugerimos a participação do <strong>Executive Sponsor</strong> nesta sessão final para validação do roadmap e alinhamento dos próximos passos estratégicos.
+                                        </p>
+                                    </td>
+                                </tr>
+                            </table>
+
+                            <!-- Join Button -->
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                <tr>
+                                    <td style="text-align: center; padding: 15px 0;">
+                                        <a href="[MEETING_LINK]" style="display: inline-block; background-color: #D83B01; color: #ffffff; text-decoration: none; padding: 14px 35px; border-radius: 6px; font-size: 15px; font-weight: 600;">
+                                            Entrar na Reunião
+                                        </a>
+                                    </td>
+                                </tr>
+                            </table>
+
+                            <p style="margin: 20px 0 0 0; color: #333333; font-size: 15px;">
+                                <strong>[YOUR_NAME]</strong><br>
+                                <span style="color: #666666; font-size: 14px;">[YOUR_TITLE] | Software GBB Americas</span>
+                            </p>
+                        </td>
+                    </tr>
+
+                                        <!-- Footer -->
+                    <tr>
+                        <td style="background-color: #1a1a2e; padding: 25px 40px;">
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                <tr>
+                                    <td style="text-align: center;">
+                                        <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin: 0 auto 15px auto;">
+                                            <tr>
+                                                <td style="vertical-align: middle;">
+                                                    <img src="https://raw.githubusercontent.com/paulasilvatech/Agentic-DevOps-Workshop/main/images/logo-msft-github-color.png" alt="Microsoft + GitHub" width="64" height="28" style="display: block;">
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        <p style="margin: 0 0 8px 0; color: #ffffff; font-size: 13px; font-weight: 600;">
+                                            AI Maturity Assessment | Exclusivo para clientes estratégicos
+                                        </p>
+                                        <p style="margin: 0; color: #888888; font-size: 11px;">
+                                            Microsoft Corporation | Acelerando a Transformação com IA
+                                        </p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                </table>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

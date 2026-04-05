@@ -1,0 +1,175 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - generic [ref=e4]:
+        - img [ref=e6]
+        - generic [ref=e8]:
+          - generic [ref=e9]: AI Maturity
+          - generic [ref=e10]: Assessment Platform
+      - navigation [ref=e11]:
+        - link "Dashboard" [ref=e12] [cursor=pointer]:
+          - /url: /dashboard
+          - img [ref=e13]
+          - generic [ref=e18]: Dashboard
+        - link "Customers" [ref=e19] [cursor=pointer]:
+          - /url: /customers
+          - img [ref=e20]
+          - generic [ref=e25]: Customers
+        - link "Assessments" [ref=e26] [cursor=pointer]:
+          - /url: /assessments
+          - img [ref=e27]
+          - generic [ref=e30]: Assessments
+        - link "Framework" [ref=e31] [cursor=pointer]:
+          - /url: /framework
+          - img [ref=e32]
+          - generic [ref=e34]: Framework
+        - link "Settings" [ref=e35] [cursor=pointer]:
+          - /url: /settings
+          - img [ref=e36]
+          - generic [ref=e39]: Settings
+      - generic [ref=e40]:
+        - generic [ref=e41]:
+          - paragraph [ref=e42]: Paula Silva
+          - paragraph [ref=e43]: facilitator
+        - button "Logout" [ref=e44]:
+          - img [ref=e45]
+          - generic [ref=e48]: Logout
+    - main [ref=e49]:
+      - generic [ref=e51]:
+        - generic [ref=e52]:
+          - button [ref=e53] [cursor=pointer]:
+            - img [ref=e54]
+          - generic [ref=e56]:
+            - img [ref=e57]
+            - textbox "Search customers..." [ref=e60]
+        - generic [ref=e61]:
+          - button "Notifications" [ref=e62] [cursor=pointer]:
+            - img [ref=e63]
+          - generic [ref=e67]:
+            - generic [ref=e68]:
+              - paragraph [ref=e69]: Paula Silva
+              - paragraph [ref=e70]: facilitator
+            - generic [ref=e71]: PS
+      - generic [ref=e72]:
+        - generic [ref=e75]:
+          - generic [ref=e76]:
+            - generic [ref=e77]:
+              - heading "Framework Reference" [level=1] [ref=e78]
+              - paragraph [ref=e79]: Explore the pillars, strategies, and capabilities of the AI Maturity Framework.
+            - generic [ref=e80]:
+              - generic [ref=e81]:
+                - button "All" [ref=e82] [cursor=pointer]
+                - button "L0" [ref=e83] [cursor=pointer]
+                - button "L1" [ref=e84] [cursor=pointer]
+                - button "L2" [ref=e85] [cursor=pointer]
+                - button "L3" [ref=e86] [cursor=pointer]
+                - button "L4" [ref=e87] [cursor=pointer]
+              - generic [ref=e88]:
+                - img [ref=e89]
+                - textbox "Search capabilities..." [ref=e92]
+              - button "Methodology Guide" [ref=e93] [cursor=pointer]:
+                - img [ref=e94]
+                - text: Methodology Guide
+          - generic [ref=e96]:
+            - heading "Maturity Levels" [level=3] [ref=e97]:
+              - img [ref=e98]
+              - text: Maturity Levels
+            - generic [ref=e100]:
+              - generic [ref=e101] [cursor=pointer]:
+                - generic [ref=e102]:
+                  - paragraph [ref=e103]: L0
+                  - img [ref=e104]
+                - paragraph [ref=e106]: Traditional
+                - paragraph [ref=e107]: Manual processes, no AI tools, siloed teams.
+              - generic [ref=e108] [cursor=pointer]:
+                - generic [ref=e109]:
+                  - paragraph [ref=e110]: L1
+                  - img [ref=e111]
+                - paragraph [ref=e113]: AI-Assisted
+                - paragraph [ref=e114]: Basic experimentation with AI tools.
+              - generic [ref=e115] [cursor=pointer]:
+                - generic [ref=e116]:
+                  - paragraph [ref=e117]: L2
+                  - img [ref=e118]
+                - paragraph [ref=e120]: AI-Enhanced
+                - paragraph [ref=e121]: AI integrated into core workflows.
+              - generic [ref=e122] [cursor=pointer]:
+                - generic [ref=e123]:
+                  - paragraph [ref=e124]: L3
+                  - img [ref=e125]
+                - paragraph [ref=e127]: AI-Optimized
+                - paragraph [ref=e128]: Data-driven AI optimization.
+              - generic [ref=e129] [cursor=pointer]:
+                - generic [ref=e130]:
+                  - paragraph [ref=e131]: L4
+                  - img [ref=e132]
+                - paragraph [ref=e134]: Agentic
+                - paragraph [ref=e135]: AI-first enterprise culture.
+          - generic [ref=e136]:
+            - generic [ref=e137]:
+              - heading "Maturity Matrix Comparison" [level=3] [ref=e138]
+              - paragraph [ref=e139]: A side-by-side comparison of AI maturity dimensions.
+            - table [ref=e141]:
+              - rowgroup [ref=e142]:
+                - row "Dimension L0 L1 L2 L3 L4" [ref=e143]:
+                  - columnheader "Dimension" [ref=e144]
+                  - columnheader "L0" [ref=e145]:
+                    - generic [ref=e146]: L0
+                  - columnheader "L1" [ref=e148]:
+                    - generic [ref=e149]: L1
+                  - columnheader "L2" [ref=e151]:
+                    - generic [ref=e152]: L2
+                  - columnheader "L3" [ref=e154]:
+                    - generic [ref=e155]: L3
+                  - columnheader "L4" [ref=e157]:
+                    - generic [ref=e158]: L4
+              - rowgroup [ref=e160]:
+                - row "Tooling Legacy / Manual Experimental AI Standardized AI Stack Custom / RAG Systems Autonomous Agents" [ref=e161]:
+                  - cell "Tooling" [ref=e162]
+                  - cell "Legacy / Manual" [ref=e163]
+                  - cell "Experimental AI" [ref=e164]
+                  - cell "Standardized AI Stack" [ref=e165]
+                  - cell "Custom / RAG Systems" [ref=e166]
+                  - cell "Autonomous Agents" [ref=e167]
+                - row "Process Siloed / Ad-hoc Individual Pilots Integrated Workflows Data-Driven Optimization Self-Healing / Orchestrated" [ref=e168]:
+                  - cell "Process" [ref=e169]
+                  - cell "Siloed / Ad-hoc" [ref=e170]
+                  - cell "Individual Pilots" [ref=e171]
+                  - cell "Integrated Workflows" [ref=e172]
+                  - cell "Data-Driven Optimization" [ref=e173]
+                  - cell "Self-Healing / Orchestrated" [ref=e174]
+                - row "Culture Resistant to Change Curious / Exploratory AI-First Mindset Continuous Learning Agent-Human Synergy" [ref=e175]:
+                  - cell "Culture" [ref=e176]
+                  - cell "Resistant to Change" [ref=e177]
+                  - cell "Curious / Exploratory" [ref=e178]
+                  - cell "AI-First Mindset" [ref=e179]
+                  - cell "Continuous Learning" [ref=e180]
+                  - cell "Agent-Human Synergy" [ref=e181]
+                - row "Impact High Manual Toil Marginal Velocity Gains Measurable Productivity High Velocity & Quality Exponential Innovation" [ref=e182]:
+                  - cell "Impact" [ref=e183]
+                  - cell "High Manual Toil" [ref=e184]
+                  - cell "Marginal Velocity Gains" [ref=e185]
+                  - cell "Measurable Productivity" [ref=e186]
+                  - cell "High Velocity & Quality" [ref=e187]
+                  - cell "Exponential Innovation" [ref=e188]
+          - generic [ref=e190]:
+            - img [ref=e192]
+            - heading "No capabilities found" [level=3] [ref=e195]
+            - paragraph [ref=e196]: Try adjusting your search terms or maturity level filter.
+            - button "Clear all filters" [ref=e197] [cursor=pointer]
+          - generic [ref=e199]:
+            - heading "Expert-Led Methodology" [level=3] [ref=e200]
+            - paragraph [ref=e201]: Built on years of experience leading AI transformations at top technology companies.
+            - generic [ref=e202]:
+              - button "Download Full Guide" [ref=e203] [cursor=pointer]
+              - button "Watch Overview" [ref=e204] [cursor=pointer]
+        - generic [ref=e206]:
+          - generic [ref=e207]:
+            - generic [ref=e208]: AI
+            - generic [ref=e209]: AI Maturity Framework
+          - generic [ref=e210]:
+            - generic [ref=e211]: Methodology Guide
+            - generic [ref=e212]: Support
+            - generic [ref=e213]: Privacy Policy
+          - paragraph [ref=e214]: © 2026 Microsoft Americas Software GBB
+  - alert [ref=e215]

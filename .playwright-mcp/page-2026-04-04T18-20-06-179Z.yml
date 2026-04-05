@@ -1,0 +1,106 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - generic [ref=e4]:
+        - img [ref=e6]
+        - generic [ref=e8]:
+          - generic [ref=e9]: AI Maturity
+          - generic [ref=e10]: Assessment Platform
+      - navigation [ref=e11]:
+        - link "Dashboard" [ref=e12] [cursor=pointer]:
+          - /url: /dashboard
+          - img [ref=e13]
+          - generic [ref=e18]: Dashboard
+        - link "Assessments" [ref=e19] [cursor=pointer]:
+          - /url: /assessments
+          - img [ref=e20]
+          - generic [ref=e23]: Assessments
+        - link "Framework" [ref=e24] [cursor=pointer]:
+          - /url: /framework
+          - img [ref=e25]
+          - generic [ref=e27]: Framework
+        - link "Settings" [ref=e28] [cursor=pointer]:
+          - /url: /settings
+          - img [ref=e29]
+          - generic [ref=e32]: Settings
+      - generic [ref=e33]:
+        - generic [ref=e34]:
+          - paragraph [ref=e35]: Paula Silva
+          - paragraph [ref=e36]: facilitator
+        - button "Logout" [ref=e37]:
+          - img [ref=e38]
+          - generic [ref=e41]: Logout
+    - main [ref=e42]:
+      - generic [ref=e44]:
+        - button [ref=e46] [cursor=pointer]:
+          - img [ref=e47]
+        - generic [ref=e48]:
+          - button "Notifications" [ref=e49] [cursor=pointer]:
+            - img [ref=e50]
+          - generic [ref=e54]:
+            - generic [ref=e55]:
+              - paragraph [ref=e56]: Paula Silva
+              - paragraph [ref=e57]: facilitator
+            - generic [ref=e58]: PS
+      - generic [ref=e59]:
+        - generic [ref=e62]:
+          - generic [ref=e63]:
+            - generic [ref=e64]:
+              - heading "Assessments" [level=1] [ref=e65]
+              - paragraph [ref=e66]: Track and manage all AI maturity assessments across your portfolio.
+            - button "New Assessment" [ref=e68] [cursor=pointer]:
+              - img [ref=e69]
+              - text: New Assessment
+          - generic [ref=e70]:
+            - generic [ref=e71]:
+              - img [ref=e72]
+              - textbox "Search assessments, customers..." [ref=e75]
+            - generic [ref=e76]:
+              - generic [ref=e77] [cursor=pointer]:
+                - img [ref=e78]
+                - combobox [ref=e80]:
+                  - option "All Status" [selected]
+                  - option "Completed"
+                  - option "In Progress"
+                  - option "Not Started"
+                  - option "Analysis"
+              - generic [ref=e81] [cursor=pointer]:
+                - img [ref=e82]
+                - combobox [ref=e84]:
+                  - option "All Time" [selected]
+                  - option "Last 30 Days"
+                  - option "Last Quarter"
+                  - option "Last Year"
+          - generic [ref=e86]:
+            - img [ref=e87]
+            - heading "No assessments yet" [level=3] [ref=e90]
+            - paragraph [ref=e91]: Create your first assessment to start tracking AI maturity across your portfolio.
+            - button "New Assessment" [ref=e92] [cursor=pointer]:
+              - img [ref=e93]
+              - text: New Assessment
+          - generic [ref=e94]:
+            - generic [ref=e95]:
+              - img [ref=e97]
+              - generic [ref=e100]:
+                - paragraph [ref=e101]: Completed
+                - paragraph [ref=e102]: "0"
+            - generic [ref=e103]:
+              - img [ref=e105]
+              - generic [ref=e108]:
+                - paragraph [ref=e109]: In Progress
+                - paragraph [ref=e110]: "0"
+            - generic [ref=e111]:
+              - img [ref=e113]
+              - generic [ref=e116]:
+                - paragraph [ref=e117]: Average Score
+                - paragraph [ref=e118]: N/A
+        - generic [ref=e120]:
+          - generic [ref=e121]:
+            - generic [ref=e122]: AI
+            - generic [ref=e123]: AI Maturity Framework
+          - generic [ref=e124]:
+            - generic [ref=e125]: Methodology Guide
+            - generic [ref=e126]: Support
+            - generic [ref=e127]: Privacy Policy
+          - paragraph [ref=e128]: © 2026 Microsoft Americas Software GBB
+  - alert [ref=e129]

@@ -1,0 +1,5403 @@
+{
+  "metadata": {
+    "version": "2.3",
+    "date": "2026-02-04",
+    "description": "AI Maturity Scoring Criteria — Complete (28 capabilities, 171 questions)",
+    "total_questions": 171
+  },
+  "maturity_levels": {
+    "L0": {
+      "name": "Traditional",
+      "range": "0.0 - 0.4",
+      "description": "Manual, ad-hoc, no AI adoption"
+    },
+    "L1": {
+      "name": "AI-Assisted",
+      "range": "0.5 - 1.4",
+      "description": "Piloting AI tools, <20% adoption"
+    },
+    "L2": {
+      "name": "AI-Enhanced",
+      "range": "1.5 - 2.4",
+      "description": "Significant AI adoption 50%+"
+    },
+    "L3": {
+      "name": "AI-Optimized",
+      "range": "2.5 - 3.4",
+      "description": "Wide AI adoption 75%+, AI agents"
+    },
+    "L4": {
+      "name": "Agentic/Autonomous",
+      "range": "3.5 - 4.0",
+      "description": "Full AI integration, multi-agent"
+    }
+  },
+  "question_weights": {
+    "1.0": "Critical - Core adoption/maturity indicator",
+    "0.8": "Important - Key performance metric",
+    "0.5": "Complementary - Supporting practice",
+    "0.3": "Context - Background information"
+  },
+  "executive_discovery": {
+    "session": 1,
+    "name": "Executive Discovery & Landscape",
+    "duration": "2 hours",
+    "participants": "CTO, VP Engineering, Senior Leadership",
+    "questions": {
+      "EX-SC-Q1": {
+        "question": "What are your top 3 business priorities for the next 12-18 months?",
+        "weight": 1.0,
+        "unit": "maturity_scale",
+        "kpi": "What are your top 3 business priorities for the next 12-1...",
+        "evidence": "",
+        "category": "strategic_context",
+        "pe": false,
+        "levels": {
+          "L0": {
+            "threshold": "None",
+            "description": "Not implemented or not measured"
+          },
+          "L1": {
+            "threshold": "Basic",
+            "description": "Initial/pilot stage, ad-hoc approach"
+          },
+          "L2": {
+            "threshold": "Standard",
+            "description": "Defined process, 50%+ adoption"
+          },
+          "L3": {
+            "threshold": "Advanced",
+            "description": "Measured and optimized, 75%+ adoption"
+          },
+          "L4": {
+            "threshold": "Comprehensive",
+            "description": "AI-driven, autonomous, 90%+ adoption"
+          }
+        }
+      },
+      "EX-SC-Q2": {
+        "question": "What is your vision for AI transformation in software delivery?",
+        "weight": 1.0,
+        "unit": "maturity_scale",
+        "kpi": "What is your vision for AI transformation in software del...",
+        "evidence": "",
+        "category": "strategic_context",
+        "pe": false,
+        "levels": {
+          "L0": {
+            "threshold": "None",
+            "description": "Not implemented or not measured"
+          },
+          "L1": {
+            "threshold": "Basic",
+            "description": "Initial/pilot stage, ad-hoc approach"
+          },
+          "L2": {
+            "threshold": "Standard",
+            "description": "Defined process, 50%+ adoption"
+          },
+          "L3": {
+            "threshold": "Advanced",
+            "description": "Measured and optimized, 75%+ adoption"
+          },
+          "L4": {
+            "threshold": "Comprehensive",
+            "description": "AI-driven, autonomous, 90%+ adoption"
+          }
+        }
+      },
+      "EX-SC-Q3": {
+        "question": "What are the main bottlenecks slowing down your software delivery today?",
+        "weight": 0.8,
+        "unit": "maturity_scale",
+        "kpi": "What are the main bottlenecks slowing down your software ...",
+        "evidence": "",
+        "category": "strategic_context",
+        "pe": false,
+        "levels": {
+          "L0": {
+            "threshold": "None",
+            "description": "Not implemented or not measured"
+          },
+          "L1": {
+            "threshold": "Basic",
+            "description": "Initial/pilot stage, ad-hoc approach"
+          },
+          "L2": {
+            "threshold": "Standard",
+            "description": "Defined process, 50%+ adoption"
+          },
+          "L3": {
+            "threshold": "Advanced",
+            "description": "Measured and optimized, 75%+ adoption"
+          },
+          "L4": {
+            "threshold": "Comprehensive",
+            "description": "AI-driven, autonomous, 90%+ adoption"
+          }
+        }
+      },
+      "EX-SC-Q4": {
+        "question": "What triggered this assessment? What problem are you trying to solve?",
+        "weight": 0.8,
+        "unit": "maturity_scale",
+        "kpi": "What triggered this assessment? What problem are you tryi...",
+        "evidence": "",
+        "category": "strategic_context",
+        "pe": false,
+        "levels": {
+          "L0": {
+            "threshold": "None",
+            "description": "Not implemented or not measured"
+          },
+          "L1": {
+            "threshold": "Basic",
+            "description": "Initial/pilot stage, ad-hoc approach"
+          },
+          "L2": {
+            "threshold": "Standard",
+            "description": "Defined process, 50%+ adoption"
+          },
+          "L3": {
+            "threshold": "Advanced",
+            "description": "Measured and optimized, 75%+ adoption"
+          },
+          "L4": {
+            "threshold": "Comprehensive",
+            "description": "AI-driven, autonomous, 90%+ adoption"
+          }
+        }
+      },
+      "EX-SC-Q5": {
+        "question": "What timeline do you envision for transformation initiatives?",
+        "weight": 0.5,
+        "unit": "duration",
+        "kpi": "What timeline do you envision for transformation initiatives",
+        "evidence": "",
+        "category": "strategic_context",
+        "pe": false,
+        "levels": {
+          "L0": {
+            "threshold": "None",
+            "description": "Not implemented or not measured"
+          },
+          "L1": {
+            "threshold": "Basic",
+            "description": "Initial/pilot stage, ad-hoc approach"
+          },
+          "L2": {
+            "threshold": "Standard",
+            "description": "Defined process, 50%+ adoption"
+          },
+          "L3": {
+            "threshold": "Advanced",
+            "description": "Measured and optimized, 75%+ adoption"
+          },
+          "L4": {
+            "threshold": "Comprehensive",
+            "description": "AI-driven, autonomous, 90%+ adoption"
+          }
+        }
+      },
+      "EX-OS-Q1": {
+        "question": "How many developers, DevOps engineers, and platform engineers do you have?",
+        "weight": 0.8,
+        "unit": "percentage",
+        "kpi": "How many developers, DevOps engineers, and platform engin...",
+        "evidence": "",
+        "category": "organizational_structure",
+        "pe": false,
+        "levels": {
+          "L0": {
+            "threshold": "None",
+            "description": "Not implemented or not measured"
+          },
+          "L1": {
+            "threshold": "Basic",
+            "description": "Initial/pilot stage, ad-hoc approach"
+          },
+          "L2": {
+            "threshold": "Standard",
+            "description": "Defined process, 50%+ adoption"
+          },
+          "L3": {
+            "threshold": "Advanced",
+            "description": "Measured and optimized, 75%+ adoption"
+          },
+          "L4": {
+            "threshold": "Comprehensive",
+            "description": "AI-driven, autonomous, 90%+ adoption"
+          }
+        }
+      },
+      "EX-OS-Q2": {
+        "question": "How are your engineering teams organized (by product, function, region)?",
+        "weight": 0.5,
+        "unit": "maturity_scale",
+        "kpi": "How are your engineering teams organized (by product, fun...",
+        "evidence": "",
+        "category": "organizational_structure",
+        "pe": false,
+        "levels": {
+          "L0": {
+            "threshold": "None",
+            "description": "Not implemented or not measured"
+          },
+          "L1": {
+            "threshold": "Basic",
+            "description": "Initial/pilot stage, ad-hoc approach"
+          },
+          "L2": {
+            "threshold": "Standard",
+            "description": "Defined process, 50%+ adoption"
+          },
+          "L3": {
+            "threshold": "Advanced",
+            "description": "Measured and optimized, 75%+ adoption"
+          },
+          "L4": {
+            "threshold": "Comprehensive",
+            "description": "AI-driven, autonomous, 90%+ adoption"
+          }
+        }
+      },
+      "EX-OS-Q3": {
+        "question": "Do you have a dedicated Platform Engineering team? If so, how large?",
+        "weight": 1.0,
+        "unit": "boolean",
+        "kpi": "Do you have a dedicated Platform Engineering team? If so,...",
+        "evidence": "",
+        "category": "organizational_structure",
+        "pe": true,
+        "levels": {
+          "L0": {
+            "threshold": "None",
+            "description": "Not implemented or not measured"
+          },
+          "L1": {
+            "threshold": "Basic",
+            "description": "Initial/pilot stage, ad-hoc approach"
+          },
+          "L2": {
+            "threshold": "Standard",
+            "description": "Defined process, 50%+ adoption"
+          },
+          "L3": {
+            "threshold": "Advanced",
+            "description": "Measured and optimized, 75%+ adoption"
+          },
+          "L4": {
+            "threshold": "Comprehensive",
+            "description": "AI-driven, autonomous, 90%+ adoption"
+          }
+        }
+      },
+      "EX-OS-Q4": {
+        "question": "What is the reporting structure for technology teams?",
+        "weight": 0.3,
+        "unit": "maturity_scale",
+        "kpi": "What is the reporting structure for technology teams",
+        "evidence": "",
+        "category": "organizational_structure",
+        "pe": false,
+        "levels": {
+          "L0": {
+            "threshold": "None",
+            "description": "Not implemented or not measured"
+          },
+          "L1": {
+            "threshold": "Basic",
+            "description": "Initial/pilot stage, ad-hoc approach"
+          },
+          "L2": {
+            "threshold": "Standard",
+            "description": "Defined process, 50%+ adoption"
+          },
+          "L3": {
+            "threshold": "Advanced",
+            "description": "Measured and optimized, 75%+ adoption"
+          },
+          "L4": {
+            "threshold": "Comprehensive",
+            "description": "AI-driven, autonomous, 90%+ adoption"
+          }
+        }
+      },
+      "EX-CS-Q1": {
+        "question": "What development tools and platforms are currently in use?",
+        "weight": 0.5,
+        "unit": "maturity_scale",
+        "kpi": "What development tools and platforms are currently in use",
+        "evidence": "",
+        "category": "current_state",
+        "pe": false,
+        "levels": {
+          "L0": {
+            "threshold": "None",
+            "description": "Not implemented or not measured"
+          },
+          "L1": {
+            "threshold": "Basic",
+            "description": "Initial/pilot stage, ad-hoc approach"
+          },
+          "L2": {
+            "threshold": "Standard",
+            "description": "Defined process, 50%+ adoption"
+          },
+          "L3": {
+            "threshold": "Advanced",
+            "description": "Measured and optimized, 75%+ adoption"
+          },
+          "L4": {
+            "threshold": "Comprehensive",
+            "description": "AI-driven, autonomous, 90%+ adoption"
+          }
+        }
+      },
+      "EX-CS-Q2": {
+        "question": "Are there ongoing AI or digital transformation initiatives? What stage?",
+        "weight": 0.8,
+        "unit": "boolean",
+        "kpi": "Are there ongoing AI or digital transformation initiative...",
+        "evidence": "",
+        "category": "current_state",
+        "pe": false,
+        "levels": {
+          "L0": {
+            "threshold": "None",
+            "description": "Not implemented or not measured"
+          },
+          "L1": {
+            "threshold": "Basic",
+            "description": "Initial/pilot stage, ad-hoc approach"
+          },
+          "L2": {
+            "threshold": "Standard",
+            "description": "Defined process, 50%+ adoption"
+          },
+          "L3": {
+            "threshold": "Advanced",
+            "description": "Measured and optimized, 75%+ adoption"
+          },
+          "L4": {
+            "threshold": "Comprehensive",
+            "description": "AI-driven, autonomous, 90%+ adoption"
+          }
+        }
+      },
+      "EX-CS-Q3": {
+        "question": "What budget has been allocated or is available for transformation?",
+        "weight": 0.8,
+        "unit": "maturity_scale",
+        "kpi": "What budget has been allocated or is available for transf...",
+        "evidence": "",
+        "category": "current_state",
+        "pe": false,
+        "levels": {
+          "L0": {
+            "threshold": "None",
+            "description": "Not implemented or not measured"
+          },
+          "L1": {
+            "threshold": "Basic",
+            "description": "Initial/pilot stage, ad-hoc approach"
+          },
+          "L2": {
+            "threshold": "Standard",
+            "description": "Defined process, 50%+ adoption"
+          },
+          "L3": {
+            "threshold": "Advanced",
+            "description": "Measured and optimized, 75%+ adoption"
+          },
+          "L4": {
+            "threshold": "Comprehensive",
+            "description": "AI-driven, autonomous, 90%+ adoption"
+          }
+        }
+      },
+      "EX-CS-Q4": {
+        "question": "Who are the key decision-makers for technology investments?",
+        "weight": 0.3,
+        "unit": "maturity_scale",
+        "kpi": "Who are the key decision-makers for technology investments",
+        "evidence": "",
+        "category": "current_state",
+        "pe": false,
+        "levels": {
+          "L0": {
+            "threshold": "None",
+            "description": "Not implemented or not measured"
+          },
+          "L1": {
+            "threshold": "Basic",
+            "description": "Initial/pilot stage, ad-hoc approach"
+          },
+          "L2": {
+            "threshold": "Standard",
+            "description": "Defined process, 50%+ adoption"
+          },
+          "L3": {
+            "threshold": "Advanced",
+            "description": "Measured and optimized, 75%+ adoption"
+          },
+          "L4": {
+            "threshold": "Comprehensive",
+            "description": "AI-driven, autonomous, 90%+ adoption"
+          }
+        }
+      }
+    }
+  },
+  "pillar_1": {
+    "name": "Developer Productivity",
+    "capabilities": {
+      "C1": {
+        "name": "AI Coding Assistants & GitHub Copilot Adoption",
+        "weight": 3,
+        "pe_relevance": "MEDIUM",
+        "questions": {
+          "P1-C1-Q1": {
+            "question": "What percentage of developers have GitHub Copilot (or similar AI assistant) licenses?",
+            "weight": 1.0,
+            "unit": "percentage",
+            "kpi": "Copilot License Penetration Rate",
+            "evidence": "License counts, adoption dashboards",
+            "levels": {
+              "L0": {
+                "threshold": "0%",
+                "description": "No AI coding assistants deployed"
+              },
+              "L1": {
+                "threshold": "<20%",
+                "description": "Pilot phase, limited licenses"
+              },
+              "L2": {
+                "threshold": "20-50%",
+                "description": "Scaling adoption across teams"
+              },
+              "L3": {
+                "threshold": "50-75%",
+                "description": "Wide adoption, most teams enabled"
+              },
+              "L4": {
+                "threshold": ">75%",
+                "description": "Universal coverage, all developers"
+              }
+            },
+            "pe": false
+          },
+          "P1-C1-Q2": {
+            "question": "How is Copilot usage measured and tracked? What metrics do you have?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "Usage Tracking Maturity",
+            "evidence": "Usage reports, acceptance rate metrics",
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "No tracking in place"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "License count only"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Acceptance rate, active users tracked"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Team-level analytics, productivity correlation"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "Real-time dashboards, ROI measurement, AI insights"
+              }
+            },
+            "pe": false
+          },
+          "P1-C1-Q3": {
+            "question": "What is the average acceptance rate for Copilot suggestions?",
+            "weight": 0.8,
+            "unit": "percentage",
+            "kpi": "Suggestion Acceptance Rate",
+            "evidence": "Copilot dashboard metrics",
+            "levels": {
+              "L0": {
+                "threshold": "N/A",
+                "description": "Not using Copilot"
+              },
+              "L1": {
+                "threshold": "<25%",
+                "description": "Low adoption, trust building"
+              },
+              "L2": {
+                "threshold": "25-40%",
+                "description": "Moderate acceptance, learning curve"
+              },
+              "L3": {
+                "threshold": "40-55%",
+                "description": "Good acceptance, integrated workflow"
+              },
+              "L4": {
+                "threshold": ">55%",
+                "description": "High acceptance, optimized prompts, context-aware"
+              }
+            },
+            "pe": false
+          },
+          "P1-C1-Q4": {
+            "question": "Are developers using Copilot Chat for documentation and explanations?",
+            "weight": 0.5,
+            "unit": "adoption_level",
+            "kpi": "Copilot Chat Utilization",
+            "evidence": "Chat usage statistics",
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "No chat feature enabled"
+              },
+              "L1": {
+                "threshold": "Experimental",
+                "description": "<10% of users, occasional use"
+              },
+              "L2": {
+                "threshold": "Adopted",
+                "description": "10-30% active, regular documentation"
+              },
+              "L3": {
+                "threshold": "Standard",
+                "description": "30-60% active, integrated in workflow"
+              },
+              "L4": {
+                "threshold": "Universal",
+                "description": ">60% active, primary doc tool"
+              }
+            },
+            "pe": false
+          },
+          "P1-C1-Q5": {
+            "question": "Are there policies governing AI code generation (security, IP, quality)?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "AI Governance Policy Maturity",
+            "evidence": "Policy documents, guidelines",
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "No policies exist"
+              },
+              "L1": {
+                "threshold": "Informal",
+                "description": "Verbal guidelines, not documented"
+              },
+              "L2": {
+                "threshold": "Documented",
+                "description": "Written policies for security, IP, quality"
+              },
+              "L3": {
+                "threshold": "Enforced",
+                "description": "Automated policy checks in pipeline"
+              },
+              "L4": {
+                "threshold": "Adaptive",
+                "description": "AI-assisted policy enforcement and updates"
+              }
+            },
+            "pe": false
+          },
+          "P1-C1-Q6": {
+            "question": "Have you measured productivity impact (lines of code, time saved)?",
+            "weight": 0.8,
+            "unit": "measurement_level",
+            "kpi": "Productivity Impact Measurement",
+            "evidence": "Productivity reports",
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "No measurement attempted"
+              },
+              "L1": {
+                "threshold": "Anecdotal",
+                "description": "Developer feedback only"
+              },
+              "L2": {
+                "threshold": "Basic Metrics",
+                "description": "Time saved, LOC metrics tracked"
+              },
+              "L3": {
+                "threshold": "Comprehensive",
+                "description": "DORA correlation, A/B testing"
+              },
+              "L4": {
+                "threshold": "Predictive",
+                "description": "AI-driven productivity prediction and optimization"
+              }
+            },
+            "pe": false
+          },
+          "P1-C1-Q7": {
+            "question": "Is Copilot configured as a standard tool in development environments?",
+            "weight": 0.5,
+            "unit": "standardization_level",
+            "kpi": "Copilot Standardization",
+            "evidence": "DevContainer configs, IDE settings",
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Individual installs only"
+              },
+              "L1": {
+                "threshold": "Optional",
+                "description": "Available but not default"
+              },
+              "L2": {
+                "threshold": "Recommended",
+                "description": "Part of standard setup guides"
+              },
+              "L3": {
+                "threshold": "Default",
+                "description": "Pre-configured in all dev environments"
+              },
+              "L4": {
+                "threshold": "Automated",
+                "description": "Auto-provisioned with context-aware settings"
+              }
+            },
+            "pe": true
+          }
+        }
+      },
+      "C2": {
+        "name": "Development Environment Standardization",
+        "weight": 2,
+        "pe_relevance": "HIGH",
+        "questions": {
+          "P1-C2-Q1": {
+            "question": "Are standardized development environments (devcontainers/Codespaces) available?",
+            "weight": 1.0,
+            "unit": "adoption_level",
+            "kpi": "Dev Environment Standardization",
+            "evidence": "Codespaces config, devcontainer.json",
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Local machine setup only"
+              },
+              "L1": {
+                "threshold": "Documented",
+                "description": "Setup guides exist, manual process"
+              },
+              "L2": {
+                "threshold": "Containerized",
+                "description": "Devcontainers/Docker for some projects"
+              },
+              "L3": {
+                "threshold": "Standard",
+                "description": "Codespaces/devcontainers for all projects"
+              },
+              "L4": {
+                "threshold": "Intelligent",
+                "description": "AI-configured environments, auto-scaling"
+              }
+            },
+            "pe": true
+          },
+          "P1-C2-Q2": {
+            "question": "How quickly can a new developer start coding on a project? (minutes/hours/days)",
+            "weight": 1.0,
+            "unit": "time",
+            "kpi": "Time to First Commit",
+            "evidence": "Onboarding time metrics",
+            "levels": {
+              "L0": {
+                "threshold": ">2 weeks",
+                "description": "Manual setup, multiple days"
+              },
+              "L1": {
+                "threshold": "1-2 weeks",
+                "description": "Documented but manual"
+              },
+              "L2": {
+                "threshold": "1-5 days",
+                "description": "Semi-automated setup"
+              },
+              "L3": {
+                "threshold": "1-4 hours",
+                "description": "One-click environment spin-up"
+              },
+              "L4": {
+                "threshold": "<1 hour",
+                "description": "Instant ready-to-code environment"
+              }
+            },
+            "pe": true
+          },
+          "P1-C2-Q3": {
+            "question": "What is the process to onboard a developer to a new repository?",
+            "weight": 0.5,
+            "unit": "process_maturity",
+            "kpi": "Repo Onboarding Process",
+            "evidence": "Onboarding documentation",
+            "levels": {
+              "L0": {
+                "threshold": "Ad-hoc",
+                "description": "Ask team members, tribal knowledge"
+              },
+              "L1": {
+                "threshold": "Documented",
+                "description": "README with setup instructions"
+              },
+              "L2": {
+                "threshold": "Scripted",
+                "description": "Setup scripts, partial automation"
+              },
+              "L3": {
+                "threshold": "Automated",
+                "description": "One-command setup, devcontainer"
+              },
+              "L4": {
+                "threshold": "Intelligent",
+                "description": "AI-guided onboarding, context-aware help"
+              }
+            },
+            "pe": false
+          },
+          "P1-C2-Q4": {
+            "question": "Is environment configuration managed centrally or per-project?",
+            "weight": 0.8,
+            "unit": "centralization_level",
+            "kpi": "Config Management Centralization",
+            "evidence": "Config management approach",
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Per-developer configuration"
+              },
+              "L1": {
+                "threshold": "Per-Project",
+                "description": "Project-level configs, not shared"
+              },
+              "L2": {
+                "threshold": "Team-Level",
+                "description": "Shared team templates"
+              },
+              "L3": {
+                "threshold": "Centralized",
+                "description": "Org-wide templates, golden paths"
+              },
+              "L4": {
+                "threshold": "Dynamic",
+                "description": "AI-managed, auto-updated configurations"
+              }
+            },
+            "pe": true
+          },
+          "P1-C2-Q5": {
+            "question": "Are development environments version-controlled and reproducible?",
+            "weight": 0.8,
+            "unit": "yes_no_partial",
+            "kpi": "Environment Reproducibility",
+            "evidence": "Git history of configs",
+            "levels": {
+              "L0": {
+                "threshold": "No",
+                "description": "No version control of environments"
+              },
+              "L1": {
+                "threshold": "Partial",
+                "description": "Some configs in git"
+              },
+              "L2": {
+                "threshold": "Mostly",
+                "description": "Most projects have versioned configs"
+              },
+              "L3": {
+                "threshold": "Yes",
+                "description": "All environments fully reproducible"
+              },
+              "L4": {
+                "threshold": "Immutable",
+                "description": "Immutable infra, instant rollback"
+              }
+            },
+            "pe": false
+          },
+          "P1-C2-Q6": {
+            "question": "Do developers experience 'works on my machine' issues frequently?",
+            "weight": 0.5,
+            "unit": "frequency_percentage",
+            "kpi": "Environment Consistency Issues",
+            "evidence": "Developer surveys, incident reports",
+            "levels": {
+              "L0": {
+                "threshold": ">30%",
+                "description": "Frequent environment issues"
+              },
+              "L1": {
+                "threshold": "20-30%",
+                "description": "Regular issues reported"
+              },
+              "L2": {
+                "threshold": "10-20%",
+                "description": "Occasional issues"
+              },
+              "L3": {
+                "threshold": "5-10%",
+                "description": "Rare issues"
+              },
+              "L4": {
+                "threshold": "<5%",
+                "description": "Near-zero environment issues"
+              }
+            },
+            "pe": false
+          }
+        }
+      },
+      "C3": {
+        "name": "Code Review Automation & Quality",
+        "weight": 2,
+        "pe_relevance": "MEDIUM",
+        "questions": {
+          "P1-C3-Q1": {
+            "question": "What automated checks run on pull requests before review?",
+            "weight": 0.8,
+            "unit": "automation_level",
+            "kpi": "PR Automation Coverage",
+            "evidence": "PR checks configuration",
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Manual review only"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Build validation only"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Build + lint + unit tests"
+              },
+              "L3": {
+                "threshold": "Comprehensive",
+                "description": "+ security scan + coverage gates"
+              },
+              "L4": {
+                "threshold": "AI-Enhanced",
+                "description": "+ AI review suggestions, auto-fix"
+              }
+            },
+            "pe": false
+          },
+          "P1-C3-Q2": {
+            "question": "How long do code reviews typically take? (hours/days)",
+            "weight": 1.0,
+            "unit": "hours",
+            "kpi": "Code Review Duration",
+            "evidence": "PR metrics dashboard",
+            "levels": {
+              "L0": {
+                "threshold": ">48 hours",
+                "description": "Multi-day reviews"
+              },
+              "L1": {
+                "threshold": "24-48 hours",
+                "description": "1-2 day turnaround"
+              },
+              "L2": {
+                "threshold": "8-24 hours",
+                "description": "Same/next day reviews"
+              },
+              "L3": {
+                "threshold": "2-8 hours",
+                "description": "Hours, not days"
+              },
+              "L4": {
+                "threshold": "<2 hours",
+                "description": "Near-instant with AI assist"
+              }
+            },
+            "pe": false
+          },
+          "P1-C3-Q3": {
+            "question": "What is the average PR cycle time from creation to merge?",
+            "weight": 1.0,
+            "unit": "hours",
+            "kpi": "PR Cycle Time",
+            "evidence": "PR analytics",
+            "levels": {
+              "L0": {
+                "threshold": ">72 hours",
+                "description": "3+ days to merge"
+              },
+              "L1": {
+                "threshold": "48-72 hours",
+                "description": "2-3 days"
+              },
+              "L2": {
+                "threshold": "24-48 hours",
+                "description": "1-2 days"
+              },
+              "L3": {
+                "threshold": "4-24 hours",
+                "description": "Same day merge common"
+              },
+              "L4": {
+                "threshold": "<4 hours",
+                "description": "Rapid iteration"
+              }
+            },
+            "pe": false
+          },
+          "P1-C3-Q4": {
+            "question": "Are AI tools used to assist code reviewers?",
+            "weight": 0.8,
+            "unit": "adoption_level",
+            "kpi": "AI Code Review Adoption",
+            "evidence": "AI review tool usage",
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "No AI assistance"
+              },
+              "L1": {
+                "threshold": "Pilot",
+                "description": "Testing with some teams"
+              },
+              "L2": {
+                "threshold": "Partial",
+                "description": "20-50% of reviews AI-assisted"
+              },
+              "L3": {
+                "threshold": "Standard",
+                "description": "50-80% AI-assisted reviews"
+              },
+              "L4": {
+                "threshold": "Universal",
+                "description": ">80% with AI suggestions"
+              }
+            },
+            "pe": false
+          },
+          "P1-C3-Q5": {
+            "question": "What security scanning is integrated into the code review process?",
+            "weight": 0.8,
+            "unit": "coverage_level",
+            "kpi": "Security Scan Integration",
+            "evidence": "Security scan configs",
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "No automated security scanning"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Manual security review"
+              },
+              "L2": {
+                "threshold": "SAST",
+                "description": "Static analysis in pipeline"
+              },
+              "L3": {
+                "threshold": "Comprehensive",
+                "description": "SAST + SCA + secrets scanning"
+              },
+              "L4": {
+                "threshold": "AI-Powered",
+                "description": "+ AI vulnerability detection"
+              }
+            },
+            "pe": false
+          },
+          "P1-C3-Q6": {
+            "question": "Is there a defined SLA for code review completion?",
+            "weight": 0.5,
+            "unit": "yes_no_enforced",
+            "kpi": "Review SLA Definition",
+            "evidence": "SLA documentation",
+            "levels": {
+              "L0": {
+                "threshold": "No",
+                "description": "No SLA defined"
+              },
+              "L1": {
+                "threshold": "Informal",
+                "description": "Guidelines but not enforced"
+              },
+              "L2": {
+                "threshold": "Defined",
+                "description": "Documented SLA exists"
+              },
+              "L3": {
+                "threshold": "Tracked",
+                "description": "SLA tracked with metrics"
+              },
+              "L4": {
+                "threshold": "Automated",
+                "description": "Auto-escalation, AI prioritization"
+              }
+            },
+            "pe": false
+          }
+        }
+      },
+      "C4": {
+        "name": "Testing & Test Generation",
+        "weight": 2,
+        "pe_relevance": "MEDIUM",
+        "questions": {
+          "P1-C4-Q1": {
+            "question": "What is the current test coverage percentage across codebases?",
+            "weight": 1.0,
+            "unit": "percentage",
+            "kpi": "What is the current test coverage percentage across codeb...",
+            "evidence": "Coverage reports",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P1-C4-Q2": {
+            "question": "Are AI tools used to generate test cases?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "Are AI tools used to generate test cases",
+            "evidence": "AI test generation usage",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P1-C4-Q3": {
+            "question": "How are integration and end-to-end tests managed?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "How are integration and end-to-end tests managed",
+            "evidence": "Test architecture docs",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P1-C4-Q4": {
+            "question": "What is the test failure rate in CI/CD pipelines?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "What is the test failure rate in CI/CD pipelines",
+            "evidence": "Pipeline metrics",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P1-C4-Q5": {
+            "question": "Are mutation testing or property-based testing practices in place?",
+            "weight": 0.5,
+            "unit": "maturity_scale",
+            "kpi": "Are mutation testing or property-based testing practices ...",
+            "evidence": "Testing practices",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P1-C4-Q6": {
+            "question": "How long does the full test suite take to execute?",
+            "weight": 0.5,
+            "unit": "duration",
+            "kpi": "How long does the full test suite take to execute",
+            "evidence": "Test execution time data",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          }
+        }
+      },
+      "C5": {
+        "name": "Knowledge Management & Documentation",
+        "weight": 2,
+        "pe_relevance": "HIGH",
+        "questions": {
+          "P1-C5-Q1": {
+            "question": "Is there a centralized developer portal or knowledge base?",
+            "weight": 1.0,
+            "unit": "boolean",
+            "kpi": "Is there a centralized developer portal or knowledge base",
+            "evidence": "Portal URL/screenshots",
+            "pe": true,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P1-C5-Q2": {
+            "question": "How is technical documentation maintained and updated?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "How is technical documentation maintained and updated",
+            "evidence": "Doc maintenance process",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P1-C5-Q3": {
+            "question": "Can developers find answers to questions without asking others?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "Can developers find answers to questions without asking o...",
+            "evidence": "Self-service metrics",
+            "pe": true,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P1-C5-Q4": {
+            "question": "Are AI tools used to search or generate documentation?",
+            "weight": 0.5,
+            "unit": "maturity_scale",
+            "kpi": "Are AI tools used to search or generate documentation",
+            "evidence": "AI doc tools in use",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P1-C5-Q5": {
+            "question": "What is the average time for a developer to find information for a task?",
+            "weight": 0.8,
+            "unit": "duration",
+            "kpi": "What is the average time for a developer to find informat...",
+            "evidence": "Developer surveys",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P1-C5-Q6": {
+            "question": "How often is documentation out of date or missing?",
+            "weight": 0.5,
+            "unit": "frequency",
+            "kpi": "How often is documentation out of date or missing",
+            "evidence": "Doc freshness audits",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          }
+        }
+      },
+      "C6": {
+        "name": "Developer Experience & Cognitive Load",
+        "weight": 3,
+        "pe_relevance": "HIGH",
+        "questions": {
+          "P1-C6-Q1": {
+            "question": "How many different tools do developers need to interact with daily?",
+            "weight": 1.0,
+            "unit": "percentage",
+            "kpi": "How many different tools do developers need to interact w...",
+            "evidence": "Tool inventory",
+            "pe": true,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P1-C6-Q2": {
+            "question": "Are common tasks automated through self-service capabilities?",
+            "weight": 1.0,
+            "unit": "maturity_scale",
+            "kpi": "Are common tasks automated through self-service capabilities",
+            "evidence": "Self-service catalog",
+            "pe": true,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P1-C6-Q3": {
+            "question": "What is the feedback from developer satisfaction/experience surveys?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "What is the feedback from developer satisfaction/experien...",
+            "evidence": "Survey results",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P1-C6-Q4": {
+            "question": "How much time do developers spend on non-coding activities?",
+            "weight": 0.8,
+            "unit": "duration",
+            "kpi": "How much time do developers spend on non-coding activities",
+            "evidence": "Time allocation data",
+            "pe": true,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P1-C6-Q5": {
+            "question": "What are the biggest frustrations developers report?",
+            "weight": 0.5,
+            "unit": "maturity_scale",
+            "kpi": "What are the biggest frustrations developers report",
+            "evidence": "Feedback reports",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P1-C6-Q6": {
+            "question": "Are there clear golden paths for common development patterns?",
+            "weight": 0.8,
+            "unit": "boolean",
+            "kpi": "Are there clear golden paths for common development patterns",
+            "evidence": "Golden path templates",
+            "pe": true,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          }
+        }
+      },
+      "C7": {
+        "name": "Onboarding & Time to Productivity",
+        "weight": 2,
+        "pe_relevance": "HIGH",
+        "questions": {
+          "P1-C7-Q1": {
+            "question": "How long until a new developer makes their first meaningful commit?",
+            "weight": 1.0,
+            "unit": "duration",
+            "kpi": "How long until a new developer makes their first meaningf...",
+            "evidence": "Onboarding time data",
+            "pe": true,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P1-C7-Q2": {
+            "question": "Is the onboarding process self-service or does it require manual assistance?",
+            "weight": 1.0,
+            "unit": "maturity_scale",
+            "kpi": "Is the onboarding process self-service or does it require...",
+            "evidence": "Onboarding process",
+            "pe": true,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P1-C7-Q3": {
+            "question": "What resources are available for new team members?",
+            "weight": 0.5,
+            "unit": "maturity_scale",
+            "kpi": "What resources are available for new team members",
+            "evidence": "Onboarding materials",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P1-C7-Q4": {
+            "question": "Are there automated tutorials or guided workflows for new developers?",
+            "weight": 0.8,
+            "unit": "boolean",
+            "kpi": "Are there automated tutorials or guided workflows for new...",
+            "evidence": "Tutorial systems",
+            "pe": true,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P1-C7-Q5": {
+            "question": "How is onboarding success measured?",
+            "weight": 0.5,
+            "unit": "maturity_scale",
+            "kpi": "How is onboarding success measured",
+            "evidence": "Success metrics",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P1-C7-Q6": {
+            "question": "What percentage of new hires complete onboarding within target time?",
+            "weight": 0.8,
+            "unit": "percentage",
+            "kpi": "What percentage of new hires complete onboarding within t...",
+            "evidence": "Completion rates",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          }
+        }
+      },
+      "C8": {
+        "name": "Code Quality Metrics & Technical Debt",
+        "weight": 2,
+        "pe_relevance": "MEDIUM",
+        "questions": {
+          "P1-C8-Q1": {
+            "question": "What code quality metrics are tracked (complexity, maintainability, etc.)?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "What code quality metrics are tracked (complexity, mainta...",
+            "evidence": "Quality dashboard",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P1-C8-Q2": {
+            "question": "How is technical debt identified and prioritized?",
+            "weight": 1.0,
+            "unit": "maturity_scale",
+            "kpi": "How is technical debt identified and prioritized",
+            "evidence": "Debt tracking system",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P1-C8-Q3": {
+            "question": "Are there automated quality gates that can block deployments?",
+            "weight": 0.8,
+            "unit": "boolean",
+            "kpi": "Are there automated quality gates that can block deployments",
+            "evidence": "Gate configuration",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P1-C8-Q4": {
+            "question": "What tools analyze code complexity and maintainability?",
+            "weight": 0.5,
+            "unit": "maturity_scale",
+            "kpi": "What tools analyze code complexity and maintainability",
+            "evidence": "Tool inventory",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P1-C8-Q5": {
+            "question": "Is there a systematic process for technical debt reduction?",
+            "weight": 0.8,
+            "unit": "boolean",
+            "kpi": "Is there a systematic process for technical debt reduction",
+            "evidence": "Debt reduction process",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P1-C8-Q6": {
+            "question": "What percentage of sprint capacity is allocated to debt reduction?",
+            "weight": 0.5,
+            "unit": "percentage",
+            "kpi": "What percentage of sprint capacity is allocated to debt r...",
+            "evidence": "Sprint allocation",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "pillar_2": {
+    "name": "DevOps Lifecycle",
+    "capabilities": {
+      "C1": {
+        "name": "CI/CD Pipeline Automation",
+        "weight": 3,
+        "pe_relevance": "HIGH",
+        "questions": {
+          "P2-C1-Q1": {
+            "question": "Are CI/CD pipelines standardized across projects/teams?",
+            "weight": 1.0,
+            "unit": "maturity_scale",
+            "kpi": "Are CI/CD pipelines standardized across projects/teams",
+            "evidence": "Pipeline templates",
+            "pe": true,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P2-C1-Q2": {
+            "question": "What percentage of deployments are fully automated (no manual steps)?",
+            "weight": 1.0,
+            "unit": "percentage",
+            "kpi": "What percentage of deployments are fully automated (no ma...",
+            "evidence": "Deployment metrics",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P2-C1-Q3": {
+            "question": "Are reusable pipeline templates available for teams?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "Are reusable pipeline templates available for teams",
+            "evidence": "Template library",
+            "pe": true,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P2-C1-Q4": {
+            "question": "How long does a typical pipeline take from commit to production?",
+            "weight": 0.8,
+            "unit": "duration",
+            "kpi": "How long does a typical pipeline take from commit to prod...",
+            "evidence": "Pipeline duration metrics",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P2-C1-Q5": {
+            "question": "What CI/CD platform(s) are in use? (GitHub Actions, Jenkins, Azure DevOps, etc.)",
+            "weight": 0.3,
+            "unit": "maturity_scale",
+            "kpi": "What CI/CD platform(s) are in use? (GitHub Actions, Jenki...",
+            "evidence": "Platform inventory",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P2-C1-Q6": {
+            "question": "What triggers deployments? (on-commit, scheduled, manual approval)",
+            "weight": 0.5,
+            "unit": "maturity_scale",
+            "kpi": "What triggers deployments? (on-commit, scheduled, manual ...",
+            "evidence": "Deployment triggers",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          }
+        }
+      },
+      "C2": {
+        "name": "Test Automation & Quality Gates",
+        "weight": 3,
+        "pe_relevance": "HIGH",
+        "questions": {
+          "P2-C2-Q1": {
+            "question": "What types of automated tests run in pipelines? (unit, integration, e2e, security)",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "What types of automated tests run in pipelines? (unit, in...",
+            "evidence": "Test configuration",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P2-C2-Q2": {
+            "question": "Are quality gates enforced before deployment can proceed?",
+            "weight": 1.0,
+            "unit": "maturity_scale",
+            "kpi": "Are quality gates enforced before deployment can proceed",
+            "evidence": "Gate configuration",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P2-C2-Q3": {
+            "question": "What is the pass/fail rate for pipeline tests?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "What is the pass/fail rate for pipeline tests",
+            "evidence": "Test metrics",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P2-C2-Q4": {
+            "question": "How are flaky tests identified and managed?",
+            "weight": 0.5,
+            "unit": "maturity_scale",
+            "kpi": "How are flaky tests identified and managed",
+            "evidence": "Flaky test tracking",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P2-C2-Q5": {
+            "question": "Is there test impact analysis to run only relevant tests for changes?",
+            "weight": 0.5,
+            "unit": "boolean",
+            "kpi": "Is there test impact analysis to run only relevant tests ...",
+            "evidence": "Test impact analysis",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          }
+        }
+      },
+      "C3": {
+        "name": "Security Scanning & Compliance",
+        "weight": 3,
+        "pe_relevance": "HIGH",
+        "questions": {
+          "P2-C3-Q1": {
+            "question": "What security scanning tools are integrated in CI/CD? (SAST, DAST, SCA)",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "What security scanning tools are integrated in CI/CD? (SA...",
+            "evidence": "Security tools inventory",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P2-C3-Q2": {
+            "question": "Is GitHub Advanced Security deployed? What features are enabled?",
+            "weight": 1.0,
+            "unit": "maturity_scale",
+            "kpi": "Is GitHub Advanced Security deployed? What features are e...",
+            "evidence": "GHAS configuration",
+            "pe": true,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P2-C3-Q3": {
+            "question": "How are security vulnerabilities prioritized and tracked?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "How are security vulnerabilities prioritized and tracked",
+            "evidence": "Vulnerability management",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P2-C3-Q4": {
+            "question": "Are security policies enforced automatically in pipelines?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "Are security policies enforced automatically in pipelines",
+            "evidence": "Policy automation",
+            "pe": true,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P2-C3-Q5": {
+            "question": "What is the average time to remediate critical vulnerabilities?",
+            "weight": 0.8,
+            "unit": "duration",
+            "kpi": "What is the average time to remediate critical vulnerabil...",
+            "evidence": "Remediation metrics",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P2-C3-Q6": {
+            "question": "Is secrets scanning enabled to prevent credential exposure?",
+            "weight": 0.5,
+            "unit": "maturity_scale",
+            "kpi": "Is secrets scanning enabled to prevent credential exposure",
+            "evidence": "Secrets scanning config",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          }
+        }
+      },
+      "C4": {
+        "name": "Release Management & Deployment",
+        "weight": 3,
+        "pe_relevance": "HIGH",
+        "questions": {
+          "P2-C4-Q1": {
+            "question": "How are releases planned and executed?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "How are releases planned and executed",
+            "evidence": "Release process docs",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P2-C4-Q2": {
+            "question": "Are release processes standardized and templated?",
+            "weight": 1.0,
+            "unit": "maturity_scale",
+            "kpi": "Are release processes standardized and templated",
+            "evidence": "Release templates",
+            "pe": true,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P2-C4-Q3": {
+            "question": "What rollback mechanisms are in place?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "What rollback mechanisms are in place",
+            "evidence": "Rollback procedures",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P2-C4-Q4": {
+            "question": "Are feature flags used for progressive delivery?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "Are feature flags used for progressive delivery",
+            "evidence": "Feature flag usage",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P2-C4-Q5": {
+            "question": "How is release success/failure measured?",
+            "weight": 0.5,
+            "unit": "maturity_scale",
+            "kpi": "How is release success/failure measured",
+            "evidence": "Release metrics",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P2-C4-Q6": {
+            "question": "Are there deployment freezes or blackout periods?",
+            "weight": 0.3,
+            "unit": "boolean",
+            "kpi": "Are there deployment freezes or blackout periods",
+            "evidence": "Deployment policies",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          }
+        }
+      },
+      "C5": {
+        "name": "Observability & Monitoring",
+        "weight": 2,
+        "pe_relevance": "MEDIUM",
+        "questions": {
+          "P2-C5-Q1": {
+            "question": "What monitoring tools are in use? (Prometheus, Grafana, Datadog, Azure Monitor)",
+            "weight": 0.5,
+            "unit": "maturity_scale",
+            "kpi": "What monitoring tools are in use? (Prometheus, Grafana, D...",
+            "evidence": "Tool inventory",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P2-C5-Q2": {
+            "question": "Is distributed tracing implemented?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "Is distributed tracing implemented",
+            "evidence": "Tracing configuration",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P2-C5-Q3": {
+            "question": "Are logs aggregated centrally and searchable?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "Are logs aggregated centrally and searchable",
+            "evidence": "Logging infrastructure",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P2-C5-Q4": {
+            "question": "How are alerts configured and managed?",
+            "weight": 0.5,
+            "unit": "maturity_scale",
+            "kpi": "How are alerts configured and managed",
+            "evidence": "Alert configuration",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P2-C5-Q5": {
+            "question": "Is there AIOps or ML-based anomaly detection?",
+            "weight": 0.8,
+            "unit": "boolean",
+            "kpi": "Is there AIOps or ML-based anomaly detection",
+            "evidence": "AIOps tools",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P2-C5-Q6": {
+            "question": "What is the mean time to detect (MTTD) for issues?",
+            "weight": 1.0,
+            "unit": "duration",
+            "kpi": "What is the mean time to detect (MTTD) for issues",
+            "evidence": "MTTD metrics",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          }
+        }
+      },
+      "C6": {
+        "name": "Incident Response & Management",
+        "weight": 2,
+        "pe_relevance": "MEDIUM",
+        "questions": {
+          "P2-C6-Q1": {
+            "question": "What is the incident response process?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "What is the incident response process",
+            "evidence": "IRP documentation",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P2-C6-Q2": {
+            "question": "Are runbooks documented and easily accessible?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "Are runbooks documented and easily accessible",
+            "evidence": "Runbook examples",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P2-C6-Q3": {
+            "question": "How are post-mortems conducted and lessons learned tracked?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "How are post-mortems conducted and lessons learned tracked",
+            "evidence": "Post-mortem samples",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P2-C6-Q4": {
+            "question": "What is the mean time to resolve (MTTR) for incidents?",
+            "weight": 1.0,
+            "unit": "duration",
+            "kpi": "What is the mean time to resolve (MTTR) for incidents",
+            "evidence": "MTTR metrics",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P2-C6-Q5": {
+            "question": "Are AI tools used for incident diagnosis?",
+            "weight": 0.5,
+            "unit": "maturity_scale",
+            "kpi": "Are AI tools used for incident diagnosis",
+            "evidence": "AI incident tools",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P2-C6-Q6": {
+            "question": "Is there an on-call rotation system?",
+            "weight": 0.3,
+            "unit": "boolean",
+            "kpi": "Is there an on-call rotation system",
+            "evidence": "On-call schedule",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          }
+        }
+      },
+      "C7": {
+        "name": "Infrastructure as Code & Automation",
+        "weight": 2,
+        "pe_relevance": "HIGH",
+        "questions": {
+          "P2-C7-Q1": {
+            "question": "What percentage of infrastructure is defined as code?",
+            "weight": 1.0,
+            "unit": "percentage",
+            "kpi": "What percentage of infrastructure is defined as code",
+            "evidence": "IaC coverage",
+            "pe": true,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P2-C7-Q2": {
+            "question": "Is infrastructure provisioning available as self-service?",
+            "weight": 1.0,
+            "unit": "maturity_scale",
+            "kpi": "Is infrastructure provisioning available as self-service",
+            "evidence": "Self-service portal",
+            "pe": true,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P2-C7-Q3": {
+            "question": "Are GitOps practices implemented?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "Are GitOps practices implemented",
+            "evidence": "GitOps workflows",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P2-C7-Q4": {
+            "question": "Are infrastructure templates/modules available for reuse?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "Are infrastructure templates/modules available for reuse",
+            "evidence": "IaC module library",
+            "pe": true,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P2-C7-Q5": {
+            "question": "How is infrastructure drift detected and corrected?",
+            "weight": 0.5,
+            "unit": "maturity_scale",
+            "kpi": "How is infrastructure drift detected and corrected",
+            "evidence": "Drift detection tools",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P2-C7-Q6": {
+            "question": "What IaC tools are in use? (Terraform, Pulumi, Bicep, ARM)",
+            "weight": 0.3,
+            "unit": "maturity_scale",
+            "kpi": "What IaC tools are in use? (Terraform, Pulumi, Bicep, ARM)",
+            "evidence": "Tool inventory",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          }
+        }
+      },
+      "C8": {
+        "name": "DORA Metrics & Performance",
+        "weight": 2,
+        "pe_relevance": "MEDIUM",
+        "questions": {
+          "P2-C8-Q1": {
+            "question": "Are all four DORA metrics tracked? (DF, LTC, CFR, MTTR)",
+            "weight": 1.0,
+            "unit": "maturity_scale",
+            "kpi": "Are all four DORA metrics tracked? (DF, LTC, CFR, MTTR)",
+            "evidence": "DORA dashboard",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P2-C8-Q2": {
+            "question": "How are metrics collected—manually or automatically?",
+            "weight": 0.5,
+            "unit": "maturity_scale",
+            "kpi": "How are metrics collected—manually or automatically",
+            "evidence": "Collection method",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P2-C8-Q3": {
+            "question": "Are metrics visible to teams and used for improvement decisions?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "Are metrics visible to teams and used for improvement dec...",
+            "evidence": "Metrics visibility",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P2-C8-Q4": {
+            "question": "What targets have been set for each metric?",
+            "weight": 0.5,
+            "unit": "maturity_scale",
+            "kpi": "What targets have been set for each metric",
+            "evidence": "Target documentation",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P2-C8-Q5": {
+            "question": "How often are metrics reviewed?",
+            "weight": 0.3,
+            "unit": "frequency",
+            "kpi": "How often are metrics reviewed",
+            "evidence": "Review cadence",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          }
+        }
+      },
+      "C9": {
+        "name": "Agentic DevOps & SRE Automation",
+        "weight": 2,
+        "pe_relevance": "HIGH",
+        "questions": {
+          "P2-C9-Q1": {
+            "question": "Are AI agents used for DevOps/SRE automation?",
+            "weight": 1.0,
+            "unit": "maturity_scale",
+            "kpi": "Are AI agents used for DevOps/SRE automation",
+            "evidence": "AI agent inventory",
+            "pe": true,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P2-C9-Q2": {
+            "question": "What tasks are automated through AI/ML?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "What tasks are automated through AI/ML",
+            "evidence": "Automation list",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P2-C9-Q3": {
+            "question": "Is there a roadmap for AI-powered automation adoption?",
+            "weight": 0.8,
+            "unit": "boolean",
+            "kpi": "Is there a roadmap for AI-powered automation adoption",
+            "evidence": "Roadmap document",
+            "pe": true,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P2-C9-Q4": {
+            "question": "How is agent behavior monitored and governed?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "How is agent behavior monitored and governed",
+            "evidence": "Governance framework",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P2-C9-Q5": {
+            "question": "What human oversight exists for autonomous actions?",
+            "weight": 0.5,
+            "unit": "maturity_scale",
+            "kpi": "What human oversight exists for autonomous actions",
+            "evidence": "Oversight process",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          }
+        }
+      },
+      "C10": {
+        "name": "Deployment Frequency & Velocity",
+        "weight": 2,
+        "pe_relevance": "MEDIUM",
+        "questions": {
+          "P2-C10-Q1": {
+            "question": "How often are deployments made to production? (per day/week/month)",
+            "weight": 1.0,
+            "unit": "frequency",
+            "kpi": "How often are deployments made to production? (per day/we...",
+            "evidence": "Deployment logs",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P2-C10-Q2": {
+            "question": "What blocks more frequent deployments?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "What blocks more frequent deployments",
+            "evidence": "Blocker analysis",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P2-C10-Q3": {
+            "question": "Are there deployment freezes or blackout periods?",
+            "weight": 0.3,
+            "unit": "boolean",
+            "kpi": "Are there deployment freezes or blackout periods",
+            "evidence": "Freeze policies",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P2-C10-Q4": {
+            "question": "How is deployment velocity measured and tracked?",
+            "weight": 0.5,
+            "unit": "maturity_scale",
+            "kpi": "How is deployment velocity measured and tracked",
+            "evidence": "Velocity metrics",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P2-C10-Q5": {
+            "question": "What is the target deployment frequency?",
+            "weight": 0.5,
+            "unit": "frequency",
+            "kpi": "What is the target deployment frequency",
+            "evidence": "Target documentation",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "pillar_3": {
+    "name": "Application Platform",
+    "capabilities": {
+      "C1": {
+        "name": "Cloud Architecture & Infrastructure",
+        "weight": 2,
+        "pe_relevance": "HIGH",
+        "questions": {
+          "P3-C1-Q1": {
+            "question": "What percentage of workloads are cloud-native vs. lift-and-shift?",
+            "weight": 1.0,
+            "unit": "percentage",
+            "kpi": "What percentage of workloads are cloud-native vs. lift-an...",
+            "evidence": "Workload inventory",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P3-C1-Q2": {
+            "question": "Are containers (Docker/Kubernetes) in use? What percentage of workloads?",
+            "weight": 0.8,
+            "unit": "percentage",
+            "kpi": "Are containers (Docker/Kubernetes) in use? What percentag...",
+            "evidence": "Container metrics",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P3-C1-Q3": {
+            "question": "Is there a multi-cloud or hybrid cloud strategy?",
+            "weight": 0.5,
+            "unit": "boolean",
+            "kpi": "Is there a multi-cloud or hybrid cloud strategy",
+            "evidence": "Cloud strategy doc",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P3-C1-Q4": {
+            "question": "Are serverless patterns adopted where appropriate?",
+            "weight": 0.5,
+            "unit": "maturity_scale",
+            "kpi": "Are serverless patterns adopted where appropriate",
+            "evidence": "Serverless usage",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P3-C1-Q5": {
+            "question": "What cloud provider(s) are used? (Azure, AWS, GCP)",
+            "weight": 0.3,
+            "unit": "maturity_scale",
+            "kpi": "What cloud provider(s) are used? (Azure, AWS, GCP)",
+            "evidence": "Cloud contracts",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          }
+        }
+      },
+      "C2": {
+        "name": "Platform Engineering & Internal Developer Portal",
+        "weight": 3,
+        "pe_relevance": "CRITICAL",
+        "questions": {
+          "P3-C2-Q1": {
+            "question": "Is there a dedicated Platform Engineering team? How large?",
+            "weight": 1.0,
+            "unit": "boolean",
+            "kpi": "Is there a dedicated Platform Engineering team? How large",
+            "evidence": "Team org chart",
+            "pe": true,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P3-C2-Q2": {
+            "question": "Is an Internal Developer Portal (IDP) implemented?",
+            "weight": 1.0,
+            "unit": "maturity_scale",
+            "kpi": "Is an Internal Developer Portal (IDP) implemented",
+            "evidence": "IDP screenshots",
+            "pe": true,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P3-C2-Q3": {
+            "question": "What golden paths/templates are available to developers?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "What golden paths/templates are available to developers",
+            "evidence": "Golden path templates",
+            "pe": true,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P3-C2-Q4": {
+            "question": "How do developers consume platform services?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "How do developers consume platform services",
+            "evidence": "Service catalog",
+            "pe": true,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P3-C2-Q5": {
+            "question": "Is the platform treated as a product with internal users/customers?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "Is the platform treated as a product with internal users/...",
+            "evidence": "Product approach",
+            "pe": true,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P3-C2-Q6": {
+            "question": "What self-service capabilities are available to developers?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "What self-service capabilities are available to developers",
+            "evidence": "Self-service catalog",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          }
+        }
+      },
+      "C3": {
+        "name": "AI/ML Operations (MLOps)",
+        "weight": 3,
+        "pe_relevance": "HIGH",
+        "questions": {
+          "P3-C3-Q1": {
+            "question": "Are machine learning models deployed in production?",
+            "weight": 1.0,
+            "unit": "maturity_scale",
+            "kpi": "Are machine learning models deployed in production",
+            "evidence": "ML model inventory",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P3-C3-Q2": {
+            "question": "Is there standardized MLOps infrastructure?",
+            "weight": 1.0,
+            "unit": "boolean",
+            "kpi": "Is there standardized MLOps infrastructure",
+            "evidence": "MLOps platform",
+            "pe": true,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P3-C3-Q3": {
+            "question": "How are models versioned and registered?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "How are models versioned and registered",
+            "evidence": "Model registry",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P3-C3-Q4": {
+            "question": "What monitoring exists for model performance and drift?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "What monitoring exists for model performance and drift",
+            "evidence": "Model monitoring",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P3-C3-Q5": {
+            "question": "Are LLM/generative AI models deployed?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "Are LLM/generative AI models deployed",
+            "evidence": "GenAI inventory",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P3-C3-Q6": {
+            "question": "What MLOps platforms are in use? (Azure ML, MLflow, Kubeflow)",
+            "weight": 0.3,
+            "unit": "maturity_scale",
+            "kpi": "What MLOps platforms are in use? (Azure ML, MLflow, Kubef...",
+            "evidence": "Platform inventory",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          }
+        }
+      },
+      "C4": {
+        "name": "Model Evaluation & AI Safety",
+        "weight": 3,
+        "pe_relevance": "HIGH",
+        "questions": {
+          "P3-C4-Q1": {
+            "question": "How are AI models evaluated before production deployment?",
+            "weight": 1.0,
+            "unit": "maturity_scale",
+            "kpi": "How are AI models evaluated before production deployment",
+            "evidence": "Evaluation process",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P3-C4-Q2": {
+            "question": "Are model evaluation standards and benchmarks defined?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "Are model evaluation standards and benchmarks defined",
+            "evidence": "Evaluation standards",
+            "pe": true,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P3-C4-Q3": {
+            "question": "Is bias testing performed on models?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "Is bias testing performed on models",
+            "evidence": "Bias testing results",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P3-C4-Q4": {
+            "question": "What AI safety practices are in place?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "What AI safety practices are in place",
+            "evidence": "Safety practices",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P3-C4-Q5": {
+            "question": "Are there AI governance policies?",
+            "weight": 0.8,
+            "unit": "boolean",
+            "kpi": "Are there AI governance policies",
+            "evidence": "Governance policy",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P3-C4-Q6": {
+            "question": "Is AI red teaming conducted?",
+            "weight": 0.5,
+            "unit": "maturity_scale",
+            "kpi": "Is AI red teaming conducted",
+            "evidence": "Red team reports",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          }
+        }
+      },
+      "C5": {
+        "name": "RAG Systems & Knowledge Retrieval",
+        "weight": 2,
+        "pe_relevance": "MEDIUM",
+        "questions": {
+          "P3-C5-Q1": {
+            "question": "Are Retrieval-Augmented Generation (RAG) systems implemented?",
+            "weight": 1.0,
+            "unit": "maturity_scale",
+            "kpi": "Are Retrieval-Augmented Generation (RAG) systems implemented",
+            "evidence": "RAG implementation",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P3-C5-Q2": {
+            "question": "What vector databases are in use?",
+            "weight": 0.5,
+            "unit": "maturity_scale",
+            "kpi": "What vector databases are in use",
+            "evidence": "Vector DB info",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P3-C5-Q3": {
+            "question": "How is enterprise data made searchable by AI?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "How is enterprise data made searchable by AI",
+            "evidence": "Data indexing",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P3-C5-Q4": {
+            "question": "What is the accuracy/relevance of RAG responses?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "What is the accuracy/relevance of RAG responses",
+            "evidence": "Accuracy metrics",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P3-C5-Q5": {
+            "question": "Are there plans to expand AI knowledge systems?",
+            "weight": 0.3,
+            "unit": "boolean",
+            "kpi": "Are there plans to expand AI knowledge systems",
+            "evidence": "Expansion roadmap",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          }
+        }
+      },
+      "C6": {
+        "name": "AI Agents & Orchestration",
+        "weight": 3,
+        "pe_relevance": "HIGH",
+        "questions": {
+          "P3-C6-Q1": {
+            "question": "Are AI agents deployed in any workflows?",
+            "weight": 1.0,
+            "unit": "maturity_scale",
+            "kpi": "Are AI agents deployed in any workflows",
+            "evidence": "Agent inventory",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P3-C6-Q2": {
+            "question": "Is there infrastructure for agent orchestration?",
+            "weight": 1.0,
+            "unit": "boolean",
+            "kpi": "Is there infrastructure for agent orchestration",
+            "evidence": "Orchestration platform",
+            "pe": true,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P3-C6-Q3": {
+            "question": "What frameworks are used for agent development? (Semantic Kernel, LangChain, AutoGen)",
+            "weight": 0.5,
+            "unit": "maturity_scale",
+            "kpi": "What frameworks are used for agent development? (Semantic...",
+            "evidence": "Framework inventory",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P3-C6-Q4": {
+            "question": "How are agents governed and monitored?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "How are agents governed and monitored",
+            "evidence": "Governance framework",
+            "pe": true,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P3-C6-Q5": {
+            "question": "What is the roadmap for agent adoption?",
+            "weight": 0.5,
+            "unit": "maturity_scale",
+            "kpi": "What is the roadmap for agent adoption",
+            "evidence": "Agent roadmap",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          }
+        }
+      },
+      "C7": {
+        "name": "Data Management & Governance",
+        "weight": 2,
+        "pe_relevance": "MEDIUM",
+        "questions": {
+          "P3-C7-Q1": {
+            "question": "How is data cataloged and discovered?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "How is data cataloged and discovered",
+            "evidence": "Data catalog",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P3-C7-Q2": {
+            "question": "What data governance policies are enforced?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "What data governance policies are enforced",
+            "evidence": "Governance policies",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P3-C7-Q3": {
+            "question": "Are data quality metrics tracked?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "Are data quality metrics tracked",
+            "evidence": "Quality metrics",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P3-C7-Q4": {
+            "question": "Is there a data mesh or centralized data platform approach?",
+            "weight": 0.5,
+            "unit": "boolean",
+            "kpi": "Is there a data mesh or centralized data platform approach",
+            "evidence": "Architecture docs",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P3-C7-Q5": {
+            "question": "How is data lineage tracked?",
+            "weight": 0.5,
+            "unit": "maturity_scale",
+            "kpi": "How is data lineage tracked",
+            "evidence": "Lineage tools",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          }
+        }
+      },
+      "C8": {
+        "name": "API Management & Service Mesh",
+        "weight": 2,
+        "pe_relevance": "HIGH",
+        "questions": {
+          "P3-C8-Q1": {
+            "question": "Is there centralized API management?",
+            "weight": 1.0,
+            "unit": "boolean",
+            "kpi": "Is there centralized API management",
+            "evidence": "API gateway",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P3-C8-Q2": {
+            "question": "Are API standards and templates available?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "Are API standards and templates available",
+            "evidence": "API standards",
+            "pe": true,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P3-C8-Q3": {
+            "question": "Is a service mesh (Istio, Linkerd) deployed?",
+            "weight": 0.5,
+            "unit": "maturity_scale",
+            "kpi": "Is a service mesh (Istio, Linkerd) deployed",
+            "evidence": "Service mesh",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P3-C8-Q4": {
+            "question": "How do developers publish and discover APIs?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "How do developers publish and discover APIs",
+            "evidence": "API catalog",
+            "pe": true,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P3-C8-Q5": {
+            "question": "What API governance policies exist?",
+            "weight": 0.5,
+            "unit": "maturity_scale",
+            "kpi": "What API governance policies exist",
+            "evidence": "Governance docs",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          }
+        }
+      },
+      "C9": {
+        "name": "Disaster Recovery & Business Continuity",
+        "weight": 2,
+        "pe_relevance": "MEDIUM",
+        "questions": {
+          "P3-C9-Q1": {
+            "question": "What are the defined RTO and RPO targets?",
+            "weight": 1.0,
+            "unit": "maturity_scale",
+            "kpi": "What are the defined RTO and RPO targets",
+            "evidence": "RTO/RPO documentation",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P3-C9-Q2": {
+            "question": "How often is disaster recovery tested?",
+            "weight": 0.8,
+            "unit": "frequency",
+            "kpi": "How often is disaster recovery tested",
+            "evidence": "DR test results",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P3-C9-Q3": {
+            "question": "Is failover automated or manual?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "Is failover automated or manual",
+            "evidence": "Failover process",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P3-C9-Q4": {
+            "question": "What backup strategies are in place?",
+            "weight": 0.5,
+            "unit": "maturity_scale",
+            "kpi": "What backup strategies are in place",
+            "evidence": "Backup configuration",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P3-C9-Q5": {
+            "question": "Are there multi-region deployment capabilities?",
+            "weight": 0.5,
+            "unit": "boolean",
+            "kpi": "Are there multi-region deployment capabilities",
+            "evidence": "Multi-region setup",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          }
+        }
+      },
+      "C10": {
+        "name": "Cost Optimization & FinOps",
+        "weight": 2,
+        "pe_relevance": "MEDIUM",
+        "questions": {
+          "P3-C10-Q1": {
+            "question": "How are cloud costs tracked and allocated?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "How are cloud costs tracked and allocated",
+            "evidence": "Cost reports",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P3-C10-Q2": {
+            "question": "Is cost visibility available to development teams?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "Is cost visibility available to development teams",
+            "evidence": "Cost dashboards",
+            "pe": true,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P3-C10-Q3": {
+            "question": "Are FinOps practices implemented?",
+            "weight": 0.8,
+            "unit": "maturity_scale",
+            "kpi": "Are FinOps practices implemented",
+            "evidence": "FinOps process",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P3-C10-Q4": {
+            "question": "What cost optimization actions have been taken?",
+            "weight": 0.5,
+            "unit": "maturity_scale",
+            "kpi": "What cost optimization actions have been taken",
+            "evidence": "Optimization history",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          },
+          "P3-C10-Q5": {
+            "question": "Are there AI tools for cost prediction/optimization?",
+            "weight": 0.5,
+            "unit": "boolean",
+            "kpi": "Are there AI tools for cost prediction/optimization",
+            "evidence": "AI cost tools",
+            "pe": false,
+            "levels": {
+              "L0": {
+                "threshold": "None",
+                "description": "Not implemented or not measured"
+              },
+              "L1": {
+                "threshold": "Basic",
+                "description": "Initial/pilot stage, ad-hoc approach"
+              },
+              "L2": {
+                "threshold": "Standard",
+                "description": "Defined process, 50%+ adoption"
+              },
+              "L3": {
+                "threshold": "Advanced",
+                "description": "Measured and optimized, 75%+ adoption"
+              },
+              "L4": {
+                "threshold": "Comprehensive",
+                "description": "AI-driven, autonomous, 90%+ adoption"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

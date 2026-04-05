@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="{{ language }}">
+<head>
+    <meta charset="utf-8">
+    <title>{{ t.executive_summary_title }} — {{ customer_name }}</title>
+    <style>
+        body { font-family: 'Segoe UI', system-ui, sans-serif; margin: 40px; color: #1a1a1a; font-size: 11pt; }
+        h1 { color: #0066FF; border-bottom: 3px solid #0066FF; padding-bottom: 10px; font-size: 20pt; }
+        h2 { color: #333; margin-top: 28px; font-size: 14pt; }
+        table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+        th, td { padding: 10px 14px; text-align: left; border-bottom: 1px solid #e5e7eb; }
+        th { background: #f1f5f9; font-weight: 600; color: #374151; }
+        .overall-score-box {
+            background: linear-gradient(135deg, #0066FF 0%, #0052cc 100%);
+            color: white;
+            border-radius: 12px;
+            padding: 24px 32px;
+            margin: 24px 0;
+            display: flex;
+            align-items: center;
+            gap: 24px;
+        }
+        .big-score { font-size: 48pt; font-weight: 800; line-height: 1; }
+        .score-label { font-size: 13pt; opacity: 0.9; margin-top: 4px; }
+        .pillar-card {
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 16px;
+            margin: 8px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .pillar-name { font-weight: 600; color: #1e293b; }
+        .pillar-score { font-size: 16pt; font-weight: 700; }
+        .level-L0 { color: #dc2626; } .level-L1 { color: #f59e0b; }
+        .level-L2 { color: #3b82f6; } .level-L3 { color: #10b981; }
+        .level-L4 { color: #8b5cf6; }
+        .badge { padding: 3px 10px; border-radius: 10px; font-size: 9pt; font-weight: 600; display: inline-block; }
+        .P0 { background: #fee2e2; color: #dc2626; }
+        .P1 { background: #fef3c7; color: #d97706; }
+        .P2 { background: #dbeafe; color: #2563eb; }
+        .P3 { background: #f3f4f6; color: #6b7280; }
+        .section-divider { border: none; border-top: 1px solid #e5e7eb; margin: 28px 0; }
+        .footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid #ddd; font-size: 9pt; color: #94a3b8; }
+        .confidential { float: right; font-weight: 600; color: #ef4444; }
+    </style>
+</head>
+<body>
+    <h1>AI Maturity Assessment<br><small style="font-size: 13pt; color: #64748b;">{{ t.executive_summary_title }}</small></h1>
+    <p style="color: #64748b; margin-top: -8px;">
+        <strong style="color: #1a1a1a;">{{ customer_name }}</strong> &mdash; {{ engagement_name }}
+    </p>
+
+    <div class="overall-score-box">
+        <div>
+            <div class="big-score">{{ overall_score }}</div>
+            <div class="score-label">{{ t.overall_score_label }} &mdash; {{ overall_level }}</div>
+        </div>
+        <div style="opacity: 0.7; font-size: 10pt; max-width: 300px; line-height: 1.6;">
+            Score ranges from 0.0 (L0 &mdash; No Practice) to 4.0 (L4 &mdash; Industry-Leading).
+            This score reflects weighted performance across all assessed capabilities.
+        </div>
+    </div>
+
+    <h2>{{ t.pillar_score_label }}</h2>
+    {% for pillar in pillar_scores %}
+    <div class="pillar-card">
+        <div>
+            <div class="pillar-name">{{ t.pillar_label }} {{ pillar.pillar }}: {{ pillar.pillar_name }}</div>
+            <div style="font-size: 9pt; color: #64748b; margin-top: 4px;">
+                {{ pillar.capabilities | length }} capabilities assessed
+            </div>
+        </div>
+        <div style="text-align: right;">
+            <div class="pillar-score level-{{ pillar.maturity_level }}">{{ "%.2f"|format(pillar.overall_score) }}</div>
+            <div style="font-size: 9pt; color: #64748b;">{{ pillar.maturity_level }}</div>
+        </div>
+    </div>
+    {% endfor %}
+
+    {% if gaps %}
+    <hr class="section-divider">
+    <h2>{{ t.top_gaps_title }}</h2>
+    <table>
+        <tr><th>{{ t.capability_header }}</th><th>{{ t.current_header }}</th><th>{{ t.target_header }}</th><th>{{ t.gap_header }}</th><th>{{ t.priority_header }}</th></tr>
+        {% for gap in gaps|sort(attribute='gap', reverse=True)|list[:5] %}
+        <tr>
+            <td>{{ gap.capability_name }}</td>
+            <td class="level-L{{ gap.current_score|int }}">{{ "%.2f"|format(gap.current_score) }}</td>
+            <td>{{ gap.target_level }}</td>
+            <td><strong>{{ "%.2f"|format(gap.gap) }}</strong></td>
+            <td><span class="badge {{ gap.priority }}">{{ gap.priority }}</span></td>
+        </tr>
+        {% endfor %}
+    </table>
+    <p style="font-size: 9pt; color: #64748b;">
+        {% if gaps|length > 5 %}
+        Showing top 5 of {{ gaps|length }} total gaps. See the full Gap Analysis report for complete details.
+        {% endif %}
+    </p>
+    {% endif %}
+
+    <div class="footer">
+        <span class="confidential">{{ t.confidential | upper }}</span>
+        {{ t.generated_by }}
+    </div>
+</body>
+</html>

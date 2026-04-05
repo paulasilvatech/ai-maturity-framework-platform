@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  @page { size: A4; margin: 2.5cm; }
+  body { font-family: 'Segoe UI', Arial, sans-serif; color: #1e293b; font-size: 11pt; line-height: 1.6; }
+  h1 { color: #0078D4; font-size: 20pt; margin-bottom: 5px; border-bottom: 3px solid #0078D4; padding-bottom: 8px; }
+  h2 { color: #1e293b; font-size: 14pt; margin-top: 20px; }
+  .subtitle { color: #64748b; font-size: 10pt; margin-bottom: 20px; }
+  .board-label { display: inline-block; background: #0078D4; color: white; padding: 2px 8px; border-radius: 4px; font-size: 9pt; font-weight: bold; margin-right: 8px; }
+  .metric-box { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px 16px; margin: 8px 0; }
+  .metric-value { font-size: 24pt; font-weight: bold; color: #0078D4; }
+  .metric-label { font-size: 9pt; color: #64748b; text-transform: uppercase; letter-spacing: 0.05em; }
+  .gap-row { padding: 6px 0; border-bottom: 1px solid #f1f5f9; }
+  .priority-p0 { color: #dc2626; font-weight: bold; }
+  .priority-p1 { color: #f59e0b; font-weight: bold; }
+  .strategy-card { background: #eff6ff; border-left: 4px solid #3b82f6; padding: 10px 14px; margin: 8px 0; border-radius: 0 6px 6px 0; }
+  .disclaimer { font-size: 8pt; color: #94a3b8; border-top: 1px solid #e2e8f0; padding-top: 10px; margin-top: 30px; }
+  table { width: 100%; border-collapse: collapse; margin: 10px 0; }
+  th { background: #f1f5f9; padding: 8px; text-align: left; font-size: 9pt; text-transform: uppercase; letter-spacing: 0.05em; color: #475569; }
+  td { padding: 6px 8px; border-bottom: 1px solid #f1f5f9; font-size: 10pt; }
+</style>
+</head>
+<body>
+
+<!-- PAGE 1 -->
+<h1>AI Maturity Assessment — Board Report</h1>
+<p class="subtitle">{{ customer_name }} | {{ date }} | Prepared by {{ facilitator }}</p>
+
+<p><span class="board-label">B</span> <strong>Brief</strong> — This report summarizes AI maturity findings in 2 pages for board-level review.</p>
+
+<h2>Overall Maturity Position</h2>
+<div style="display: flex; gap: 20px;">
+  <div class="metric-box" style="flex:1; text-align:center;">
+    <div class="metric-label">Overall Score</div>
+    <div class="metric-value">{{ overall_score }}</div>
+    <div style="font-size:10pt; color:#475569;">{{ overall_level }}</div>
+  </div>
+  <div class="metric-box" style="flex:1; text-align:center;">
+    <div class="metric-label">AI Readiness</div>
+    <div class="metric-value">{{ ai_readiness }}</div>
+    <div style="font-size:10pt; color:#475569;">{{ readiness_quadrant }}</div>
+  </div>
+  <div class="metric-box" style="flex:1; text-align:center;">
+    <div class="metric-label">Critical Gaps</div>
+    <div class="metric-value">{{ p0_gap_count }}</div>
+    <div style="font-size:10pt; color:#475569;">P0 Priority</div>
+  </div>
+</div>
+
+<h2><span class="board-label">O</span> Key Findings & Uncertainties</h2>
+<p><strong>What we know:</strong> Assessment based on {{ total_responses }} responses across {{ pillar_count }} pillars and {{ capability_count }} capabilities. Scores reflect the current state as of {{ date }}.</p>
+<p><strong>What is uncertain:</strong> Scores for capabilities with &lt;50% question completion may not fully represent organizational maturity. Industry benchmarks are based on 2025-2026 Gartner/IDC research and may shift.</p>
+
+<h2><span class="board-label">A</span> Top 5 Priority Gaps</h2>
+<table>
+  <thead><tr><th>Capability</th><th>Current</th><th>Target</th><th>Gap</th><th>Priority</th></tr></thead>
+  <tbody>
+  {% for gap in top_gaps %}
+    <tr class="gap-row">
+      <td>{{ gap.capability_name }}</td>
+      <td>{{ gap.current_score }}</td>
+      <td>{{ gap.target_level }}</td>
+      <td>{{ gap.gap }}</td>
+      <td class="priority-{{ gap.priority | lower }}">{{ gap.priority }}</td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+
+<!-- PAGE 2 -->
+<div style="page-break-before: always;"></div>
+
+<h2><span class="board-label">R</span> Strategic Recommendations</h2>
+<p>The following strategies address the highest-priority gaps and deliver measurable business outcomes:</p>
+
+{% for strategy in top_strategies %}
+<div class="strategy-card">
+  <strong>{{ strategy.name }}</strong> — {{ strategy.key_outcome }}
+  {% if strategy.case_type %}
+  <br><span style="font-size:9pt; color:#6366f1;">Business Case: {{ strategy.case_type | upper }}</span>
+  {% endif %}
+</div>
+{% endfor %}
+
+<h2>Pillar Scores</h2>
+<table>
+  <thead><tr><th>Pillar</th><th>Score</th><th>Level</th></tr></thead>
+  <tbody>
+  {% for pillar in pillar_scores %}
+    <tr><td>{{ pillar.name }}</td><td>{{ pillar.score }}</td><td>{{ pillar.level }}</td></tr>
+  {% endfor %}
+  </tbody>
+</table>
+
+<h2><span class="board-label">D</span> Recommended Next Steps</h2>
+<ol>
+  <li>Address P0 gaps within 90 days — focus on {{ top_gaps[0].capability_name if top_gaps else 'highest priority capability' }}</li>
+  <li>Allocate change management budget: +{{ change_mgmt_days }} days for training and organizational readiness</li>
+  <li>Schedule re-assessment in 6 months to measure value velocity</li>
+</ol>
+
+<div class="disclaimer">
+  <p><strong>Methodology:</strong> SUMPRODUCT weighted scoring across {{ capability_count }} capabilities. Gaps prioritized by capability weight × distance to target. Sources: Gartner ODM Framework, IDC AI Value Creation Speed model.</p>
+  <p><strong>Disclaimer:</strong> This assessment reflects self-reported organizational data validated through facilitator-led sessions. Scores are indicators, not guarantees of maturity. AI-generated insights, if any, are labeled as such and require human validation before action.</p>
+</div>
+
+</body>
+</html>

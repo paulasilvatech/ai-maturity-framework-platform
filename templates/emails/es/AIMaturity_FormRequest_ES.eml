@@ -1,0 +1,252 @@
+From: Paula Silva <paulanunes@microsoft.com>
+To:
+Subject: AI Maturity Assessment | Complete los Formularios de Evaluación
+X-Unsent: 1
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Maturity Assessment - Complete los Formularios de Evaluación</title>
+</head>
+<body style="margin: 0; padding: 0; font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif; background-color: #f5f5f5;">
+    <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color: #f5f5f5;">
+        <tr>
+            <td style="padding: 40px 20px;">
+                <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="700" style="margin: 0 auto; background-color: #ffffff; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+
+                    <!-- Header -->
+                    <tr>
+                        <td style="background-color: #0078D4; padding: 40px 40px 30px 40px;">
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                <tr>
+                                    <td>
+                                        <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin-bottom: 20px;">
+                                            <tr>
+                                                <td style="vertical-align: middle;">
+                                                    <img src="https://raw.githubusercontent.com/paulasilvatech/Agentic-DevOps-Workshop/main/images/logo-msft-github-white.png" alt="Microsoft + GitHub" width="80" height="36" style="display: block;">
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        <h1 style="margin: 0 0 10px 0; color: #ffffff; font-size: 32px; font-weight: 700; line-height: 1.2;">
+                                            AI Maturity Assessment
+                                        </h1>
+                                        <p style="margin: 0; color: #ffffff; font-size: 18px; font-weight: 300;">
+                                            Complete los Formularios de Evaluación
+                                        </p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <!-- Stats Bar -->
+                    <tr>
+                        <td style="background-color: #107C10; padding: 18px 40px;">
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                <tr>
+                                    <td style="text-align: center; padding: 0 20px;">
+                                        <p style="margin: 0; color: #ffffff; font-size: 28px; font-weight: 700;">3</p>
+                                        <p style="margin: 0; color: rgba(255,255,255,0.9); font-size: 12px; text-transform: uppercase;">Pillars</p>
+                                    </td>
+                                    <td style="text-align: center; padding: 0 20px; border-left: 1px solid rgba(255,255,255,0.3); border-right: 1px solid rgba(255,255,255,0.3);">
+                                        <p style="margin: 0; color: #ffffff; font-size: 28px; font-weight: 700;">28</p>
+                                        <p style="margin: 0; color: rgba(255,255,255,0.9); font-size: 12px; text-transform: uppercase;">Capabilities</p>
+                                    </td>
+                                    <td style="text-align: center; padding: 0 20px;">
+                                        <p style="margin: 0; color: #ffffff; font-size: 28px; font-weight: 700;">158</p>
+                                        <p style="margin: 0; color: rgba(255,255,255,0.9); font-size: 12px; text-transform: uppercase;">Questions</p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <!-- Main Content -->
+                    <tr>
+                        <td style="padding: 40px;">
+                            <p style="margin: 0 0 20px 0; color: #333333; font-size: 16px; line-height: 1.6;">
+                                Estimado(a) [NOMBRE_CLIENTE],
+                            </p>
+
+                            <p style="margin: 0 0 20px 0; color: #333333; font-size: 16px; line-height: 1.6;">
+                                Como parte de nuestro compromiso de <strong>AI Maturity Assessment</strong>, le solicitamos amablemente completar los formularios de evaluación para cada uno de los tres pilares a continuación. Sus respuestas nos permitirán realizar una evaluación integral de la madurez de IA de su organización.
+                            </p>
+
+                            <p style="margin: 0 0 30px 0; color: #333333; font-size: 16px; line-height: 1.6;">
+                                Por favor, haga clic en los botones a continuación para acceder al formulario de evaluación de cada pilar. Recomendamos completarlos en orden, ya que cada pilar se basa en el anterior.
+                            </p>
+
+                            <!-- Pillar 1 -->
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="margin-bottom: 20px; border: 2px solid #0078D4; border-radius: 8px; overflow: hidden;">
+                                <tr>
+                                    <td style="background-color: #0078D4; padding: 15px 20px;">
+                                        <p style="margin: 0; color: #ffffff; font-size: 18px; font-weight: 700;">
+                                            👨‍💻 Pilar 1: Adopción de GitHub Copilot
+                                        </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="padding: 20px;">
+                                        <p style="margin: 0 0 15px 0; color: #333333; font-size: 14px; line-height: 1.6;">
+                                            Evalúe la adopción de asistentes de codificación IA, herramientas de productividad para desarrolladores, automatización de revisión de código, prácticas de testing y métricas de experiencia del desarrollador.
+                                        </p>
+                                        <table role="presentation" cellspacing="0" cellpadding="0" border="0">
+                                            <tr>
+                                                <td>
+                                                    <a href="https://forms.microsoft.com/r/SXZ34v4HQu?origin=lprLink" style="display: inline-block; background-color: #0078D4; color: #ffffff; text-decoration: none; padding: 14px 30px; border-radius: 6px; font-size: 14px; font-weight: 600;">
+                                                        Completar Formulario Pilar 1 →
+                                                    </a>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+
+                            <!-- Pillar 2 -->
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="margin-bottom: 20px; border: 2px solid #107C10; border-radius: 8px; overflow: hidden;">
+                                <tr>
+                                    <td style="background-color: #107C10; padding: 15px 20px;">
+                                        <p style="margin: 0; color: #ffffff; font-size: 18px; font-weight: 700;">
+                                            ⚙️ Pilar 2: Plataforma e Infraestructura de IA
+                                        </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="padding: 20px;">
+                                        <p style="margin: 0 0 15px 0; color: #333333; font-size: 14px; line-height: 1.6;">
+                                            Evalúe su automatización de pipelines CI/CD, escaneo de seguridad, gestión de releases, observabilidad, infraestructura como código y prácticas DevOps/SRE incluyendo métricas DORA.
+                                        </p>
+                                        <table role="presentation" cellspacing="0" cellpadding="0" border="0">
+                                            <tr>
+                                                <td>
+                                                    <a href="https://forms.microsoft.com/r/zu1RqPv0pR?origin=lprLink" style="display: inline-block; background-color: #107C10; color: #ffffff; text-decoration: none; padding: 14px 30px; border-radius: 6px; font-size: 14px; font-weight: 600;">
+                                                        Completar Formulario Pilar 2 →
+                                                    </a>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+
+                            <!-- Pillar 3 -->
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="margin-bottom: 25px; border: 2px solid #5C2D91; border-radius: 8px; overflow: hidden;">
+                                <tr>
+                                    <td style="background-color: #5C2D91; padding: 15px 20px;">
+                                        <p style="margin: 0; color: #ffffff; font-size: 18px; font-weight: 700;">
+                                            ☁️ Pilar 3: Estrategia y Gobernanza de IA
+                                        </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="padding: 20px;">
+                                        <p style="margin: 0 0 15px 0; color: #333333; font-size: 14px; line-height: 1.6;">
+                                            Evalúe su arquitectura cloud, madurez de platform engineering, capacidades MLOps, prácticas de seguridad de IA, sistemas RAG, orquestación de agentes IA y prácticas FinOps.
+                                        </p>
+                                        <table role="presentation" cellspacing="0" cellpadding="0" border="0">
+                                            <tr>
+                                                <td>
+                                                    <a href="https://forms.microsoft.com/r/C0rtetABbU?origin=lprLink" style="display: inline-block; background-color: #5C2D91; color: #ffffff; text-decoration: none; padding: 14px 30px; border-radius: 6px; font-size: 14px; font-weight: 600;">
+                                                        Completar Formulario Pilar 3 →
+                                                    </a>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+
+                            <!-- Evidence Section -->
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="margin-bottom: 25px; background-color: #fff4f0; border-radius: 8px; border-left: 4px solid #D83B01;">
+                                <tr>
+                                    <td style="padding: 25px;">
+                                        <p style="margin: 0 0 15px 0; color: #D83B01; font-size: 16px; font-weight: 700;">
+                                            📎 Evidencia y Documentación de Soporte
+                                        </p>
+                                        <p style="margin: 0 0 15px 0; color: #333333; font-size: 14px; line-height: 1.6;">
+                                            Para enriquecer nuestra evaluación y proporcionar recomendaciones más precisas, por favor envíe la siguiente evidencia de soporte <strong>respondiendo a este correo</strong> con archivos adjuntos:
+                                        </p>
+                                        <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                            <tr><td style="padding: 8px 0; color: #333333; font-size: 14px; border-bottom: 1px solid #e1e4e8;">✓ Conteos de licencias y dashboards de adopción (Copilot, GitHub, Azure)</td></tr>
+<tr><td style="padding: 8px 0; color: #333333; font-size: 14px; border-bottom: 1px solid #e1e4e8;">✓ Informes de uso, métricas de tasa de aceptación, informes de productividad</td></tr>
+<tr><td style="padding: 8px 0; color: #333333; font-size: 14px; border-bottom: 1px solid #e1e4e8;">✓ Configuraciones de DevContainer, configuraciones de IDE, documentación de onboarding</td></tr>
+<tr><td style="padding: 8px 0; color: #333333; font-size: 14px; border-bottom: 1px solid #e1e4e8;">✓ Plantillas de pipelines, métricas de despliegue, dashboards DORA</td></tr>
+<tr><td style="padding: 8px 0; color: #333333; font-size: 14px; border-bottom: 1px solid #e1e4e8;">✓ Configuraciones de escaneo de seguridad, informes de gestión de vulnerabilidades</td></tr>
+<tr><td style="padding: 8px 0; color: #333333; font-size: 14px; border-bottom: 1px solid #e1e4e8;">✓ Informes de cobertura IaC, capturas de pantalla del portal de autoservicio</td></tr>
+<tr><td style="padding: 8px 0; color: #333333; font-size: 14px; border-bottom: 1px solid #e1e4e8;">✓ Capturas de pantalla de plataforma MLOps, documentación del registro de modelos</td></tr>
+<tr><td style="padding: 8px 0; color: #333333; font-size: 14px; border-bottom: 1px solid #e1e4e8;">✓ Catálogos de API, políticas de gobernanza, informes de costos</td></tr>
+                                        </table>
+                                        <p style="margin: 15px 0 0 0; color: #333333; font-size: 13px; line-height: 1.6; background-color: #ffffff; padding: 12px; border-radius: 4px;">
+                                            <strong>Nota:</strong> Toda la evidencia debe enviarse como archivos adjuntos respondiendo a este mensaje. Esto asegura la documentación y trazabilidad adecuada para su evaluación.
+                                        </p>
+                                    </td>
+                                </tr>
+                            </table>
+
+                            <!-- Timeline -->
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="margin-bottom: 25px; background-color: #FFB900; border-radius: 8px;">
+                                <tr>
+                                    <td style="padding: 20px; text-align: center;">
+                                        <p style="margin: 0 0 8px 0; color: #1a1a1a; font-size: 14px; font-weight: 700;">
+                                            ⏰ Cronograma Recomendado
+                                        </p>
+                                        <p style="margin: 0; color: #1a1a1a; font-size: 14px; line-height: 1.6;">
+                                            Por favor complete los tres formularios y envíe la evidencia de soporte <strong>al menos 3 días hábiles</strong> antes de su sesión de evaluación programada para permitir una revisión adecuada.
+                                        </p>
+                                    </td>
+                                </tr>
+                            </table>
+
+                            <p style="margin: 0 0 20px 0; color: #333333; font-size: 16px; line-height: 1.6;">
+                                Si tiene alguna pregunta sobre los formularios o la evidencia requerida, no dude en contactarnos.
+                            </p>
+
+                            <p style="margin: 20px 0 0 0; color: #333333; font-size: 16px; line-height: 1.6;">
+                                Saludos cordiales,
+                            </p>
+
+                            <p style="margin: 10px 0 0 0; color: #333333; font-size: 16px; line-height: 1.6;">
+                                <strong>[YOUR_NAME]</strong><br>
+                                <span style="color: #666666; font-size: 14px;">[YOUR_TITLE] | Software GBB Americas</span><br>
+                                <span style="color: #666666; font-size: 14px;">Email: [YOUR_EMAIL]</span>
+                            </p>
+                        </td>
+                    </tr>
+
+                    <!-- Footer -->
+                    <tr>
+                        <td style="background-color: #1a1a2e; padding: 25px 40px;">
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                <tr>
+                                    <td style="text-align: center;">
+                                        <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin: 0 auto 15px auto;">
+                                            <tr>
+                                                <td style="vertical-align: middle;">
+                                                    <img src="https://raw.githubusercontent.com/paulasilvatech/Agentic-DevOps-Workshop/main/images/logo-msft-github-color.png" alt="Microsoft + GitHub" width="64" height="28" style="display: block;">
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        <p style="margin: 0 0 8px 0; color: #ffffff; font-size: 13px; font-weight: 600;">
+                                            AI Maturity Assessment | Solicitud de Envío de Formularios
+                                        </p>
+                                        <p style="margin: 0; color: #888888; font-size: 11px;">
+                                            Microsoft Corporation | Accelerating AI Transformation
+                                        </p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                </table>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

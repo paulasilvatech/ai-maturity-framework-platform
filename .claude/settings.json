@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",
+      "Edit",
+      "Bash(make *)",
+      "Bash(docker compose *)",
+      "Bash(curl *)",
+      "Bash(python3 *)",
+      "Bash(node *)",
+      "mcp__mcp-ecosystem__*"
+    ],
+    "deny": [
+      "Bash(rm -rf *)",
+      "Bash(git push *)",
+      "Bash(git reset --hard*)"
+    ]
+  }
+}

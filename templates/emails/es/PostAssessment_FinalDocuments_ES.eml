@@ -1,0 +1,197 @@
+From: Paula Silva <paulanunes@microsoft.com>
+To:
+Subject: 🎉 AI Maturity Assessment Completado | Sus Documentos Finales - [CLIENT_NAME]
+X-Unsent: 1
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentos Finales - AI Maturity Assessment</title>
+</head>
+<body style="margin: 0; padding: 0; font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif; background-color: #f5f5f5;">
+    <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color: #f5f5f5;">
+        <tr>
+            <td style="padding: 40px 20px;">
+                <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="700" style="margin: 0 auto; background-color: #ffffff; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+
+                                        <!-- Header -->
+                    <tr>
+                        <td style="background-color: #0078D4; padding: 40px 40px 30px 40px;">
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                <tr>
+                                    <td>
+                                        <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin-bottom: 20px;">
+                                            <tr>
+                                                <td style="vertical-align: middle;">
+                                                    <img src="https://raw.githubusercontent.com/paulasilvatech/Agentic-DevOps-Workshop/main/images/logo-msft-github-white.png" alt="Microsoft + GitHub" width="80" height="36" style="display: block;">
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        <h1 style="margin: 0 0 10px 0; color: #ffffff; font-size: 32px; font-weight: 700; line-height: 1.2;">
+                                            AI Maturity Assessment
+                                        </h1>
+                                        <p style="margin: 0; color: #ffffff; font-size: 18px; font-weight: 300;">
+                                            Entrega Final de Documentos
+                                        </p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <!-- Main Content -->
+                    <tr>
+                        <td style="padding: 40px;">
+                            <p style="margin: 0 0 20px 0; color: #333333; font-size: 16px; line-height: 1.6;">
+                                Estimado(a) [NOMBRE_CLIENTE],
+                            </p>
+
+                            <p style="margin: 0 0 20px 0; color: #333333; font-size: 16px; line-height: 1.6;">
+                                Es un placer compartir los <strong>documentos finales</strong> del AI Maturity Assessment realizado con su equipo. Fueron <strong>12 horas</strong> de colaboración intensa que resultaron en insights valiosos y un roadmap estratégico para su jornada de transformación.
+                            </p>
+
+                            <!-- Thank You Banner -->
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="margin-bottom: 25px; background-color: #f0fff0; border-radius: 8px; border-left: 4px solid #107C10;">
+                                <tr>
+                                    <td style="padding: 20px;">
+                                        <p style="margin: 0; color: #107C10; font-size: 16px; font-weight: 600;">
+                                            🙏 ¡Gracias por la alianza y la confianza depositada en nuestro trabajo!
+                                        </p>
+                                    </td>
+                                </tr>
+                            </table>
+
+                            <!-- Documents Section -->
+                            <p style="margin: 0 0 15px 0; color: #0078D4; font-size: 16px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px;">
+                                📦 Documentos Entregados:
+                            </p>
+
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="margin-bottom: 25px; border: 1px solid #e1e4e8; border-radius: 8px;">
+                                <tr>
+                                    <td style="padding: 20px;">
+                                        <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                            <tr>
+                                                <td style="padding: 12px 0; border-bottom: 1px solid #f0f0f0;">
+                                                    <p style="margin: 0 0 5px 0; color: #333333; font-size: 15px; font-weight: 600;">📊 Informe Ejecutivo de Madurez</p>
+                                                    <p style="margin: 0; color: #666666; font-size: 13px;">Scorecard completo con puntuación por pilar y capability</p>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td style="padding: 12px 0; border-bottom: 1px solid #f0f0f0;">
+                                                    <p style="margin: 0 0 5px 0; color: #333333; font-size: 15px; font-weight: 600;">🗺️ Roadmap de Transformación</p>
+                                                    <p style="margin: 0; color: #666666; font-size: 13px;">Plan estratégico de 12-24 meses con 7 estrategias priorizadas</p>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td style="padding: 12px 0; border-bottom: 1px solid #f0f0f0;">
+                                                    <p style="margin: 0 0 5px 0; color: #333333; font-size: 15px; font-weight: 600;">⚡ Quick Wins y Recomendaciones</p>
+                                                    <p style="margin: 0; color: #666666; font-size: 13px;">Acciones inmediatas de alto impacto identificadas</p>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td style="padding: 12px 0; border-bottom: 1px solid #f0f0f0;">
+                                                    <p style="margin: 0 0 5px 0; color: #333333; font-size: 15px; font-weight: 600;">💰 Business Case y ROI</p>
+                                                    <p style="margin: 0; color: #666666; font-size: 13px;">Proyección de retorno y justificación de inversión</p>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td style="padding: 12px 0;">
+                                                    <p style="margin: 0 0 5px 0; color: #333333; font-size: 15px; font-weight: 600;">📋 Presentación Ejecutiva</p>
+                                                    <p style="margin: 0; color: #666666; font-size: 13px;">Slides de la sesión final para compartir internamente</p>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+
+                            <!-- Download Button -->
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                <tr>
+                                    <td style="text-align: center; padding: 15px 0;">
+                                        <a href="[DOWNLOAD_LINK]" style="display: inline-block; background-color: #0078D4; color: #ffffff; text-decoration: none; padding: 16px 40px; border-radius: 6px; font-size: 16px; font-weight: 600;">
+                                            📥 Descargar Documentos
+                                        </a>
+                                    </td>
+                                </tr>
+                            </table>
+
+                            <!-- Next Steps -->
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="margin: 25px 0; border: 2px solid #FFB900; border-radius: 8px;">
+                                <tr>
+                                    <td style="background-color: #FFB900; padding: 12px 20px;">
+                                        <p style="margin: 0; color: #1a1a1a; font-size: 15px; font-weight: 700;">🚀 Próximos Pasos Recomendados</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="padding: 20px;">
+                                        <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                            <tr><td style="padding: 8px 0; color: #333333; font-size: 14px;">1️⃣ Revisar los documentos con su equipo de liderazgo</td></tr>
+                                            <tr><td style="padding: 8px 0; color: #333333; font-size: 14px;">2️⃣ Priorizar los Quick Wins para implementación inmediata</td></tr>
+                                            <tr><td style="padding: 8px 0; color: #333333; font-size: 14px;">3️⃣ Agendar reunión de follow-up para definir primeros sprints</td></tr>
+                                            <tr><td style="padding: 8px 0; color: #333333; font-size: 14px;">4️⃣ Involucrar stakeholders con la presentación ejecutiva</td></tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+
+                            <p style="margin: 0 0 20px 0; color: #333333; font-size: 16px; line-height: 1.6;">
+                                Quedamos a su disposición para apoyarlos en la ejecución del roadmap. Contáctenos para agendar una reunión de follow-up o aclarar dudas sobre los próximos pasos.
+                            </p>
+
+                            <p style="margin: 20px 0 0 0; color: #333333; font-size: 16px; line-height: 1.6;">
+                                ¡Felicitaciones por completar el assessment y éxito en la jornada de transformación!
+                            </p>
+
+                            <p style="margin: 20px 0 0 0; color: #333333; font-size: 16px; line-height: 1.6;">
+                                Atentamente,
+                            </p>
+
+                            <p style="margin: 10px 0 0 0; color: #333333; font-size: 16px; line-height: 1.6;">
+                                <strong>[YOUR_NAME]</strong><br>
+                                <span style="color: #666666; font-size: 14px;">[YOUR_TITLE] | Software GBB Americas</span><br>
+                                <span style="color: #666666; font-size: 14px;">Email: [YOUR_EMAIL]</span>
+                            </p>
+                        </td>
+                    </tr>
+
+                                        <!-- Footer -->
+                    <tr>
+                        <td style="background-color: #1a1a2e; padding: 25px 40px;">
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                <tr>
+                                    <td style="text-align: center;">
+                                        <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin: 0 auto 15px auto;">
+                                            <tr>
+                                                <td style="vertical-align: middle;">
+                                                    <img src="https://raw.githubusercontent.com/paulasilvatech/Agentic-DevOps-Workshop/main/images/logo-msft-github-color.png" alt="Microsoft + GitHub" width="64" height="28" style="display: block;">
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        <p style="margin: 0 0 8px 0; color: #ffffff; font-size: 13px; font-weight: 600;">
+                                            AI Maturity Assessment | Exclusivo para clientes estratégicos
+                                        </p>
+                                        <p style="margin: 0; color: #888888; font-size: 11px;">
+                                            Microsoft Corporation | Acelerando la Transformación con IA
+                                        </p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                </table>
+                        </td>
+                    </tr>
+
+                </table>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

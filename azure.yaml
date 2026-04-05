@@ -1,0 +1,25 @@
+name: ai-maturity-framework
+metadata:
+  template: ai-maturity-framework@0.0.1
+infra:
+  path: .infra
+services:
+  backend:
+    project: app/src/backend-rust
+    language: docker
+    host: appservice
+    docker:
+      path: app/src/backend-rust/Dockerfile
+  frontend:
+    project: app/src/frontend
+    language: js
+    host: appservice
+hooks:
+  # After provisioning, write app/src/backend-rust/.env for local development.
+  postprovision:
+    posix:
+      shell: sh
+      run: scripts/postprovision.sh
+    windows:
+      shell: pwsh
+      run: scripts/postprovision.ps1

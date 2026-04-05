@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    @apply font-sans text-neutral-text bg-neutral-bg antialiased;
+  }
+  ::selection {
+    @apply bg-ms-primary/20;
+  }
+}
+
+@layer components {
+  /* Microsoft 4-color gradient bar */
+  .ms-gradient-bar {
+    height: 4px;
+    background: linear-gradient(
+      to right,
+      #F25022 25%,
+      #7FBA00 25%,
+      #7FBA00 50%,
+      #00A4EF 50%,
+      #00A4EF 75%,
+      #FFB900 75%
+    );
+  }
+
+  /* Annotation boxes */
+  .annotation {
+    @apply py-3 px-4 my-3 rounded-r-lg text-body border-l-4;
+  }
+  .annotation-info {
+    @apply bg-[#E8F4FD] border-l-ms-primary;
+  }
+  .annotation-success {
+    @apply bg-[#E8F5E9] border-l-ms-dark-green;
+  }
+  .annotation-warning {
+    @apply bg-[#FFF3E0] border-l-ms-yellow;
+  }
+  .annotation-critical {
+    @apply bg-[#FDEDED] border-l-ms-red;
+  }
+
+  /* Scrollbar */
+  .custom-scrollbar::-webkit-scrollbar { width: 6px; }
+  .custom-scrollbar::-webkit-scrollbar-track { background: transparent; }
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    @apply bg-neutral-subtle rounded-full;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    @apply bg-neutral-secondary;
+  }
+}
+
+@layer utilities {
+  .transition-default {
+    @apply transition-all duration-200 ease-in-out;
+  }
+}

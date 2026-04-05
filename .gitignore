@@ -1,0 +1,59 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Thumbnails
+Thumbs.db
+ehthumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# OS generated files
+.Spotlight-V100
+.Trashes
+
+# Environment variable files — contain real Cosmos DB and Azure keys.
+# These are generated automatically by scripts/postprovision.{ps1,sh}.
+# Never commit real credentials.
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# AZD environment state (contains provisioned resource names and secrets)
+.azure/
+
+# Node.js
+node_modules/
+dist/
+.next/
+out/
+
+# Large binary files — use templates/README.md for references
+*.pptx
+*.pdf
+*.xlsx
+*.docx
+*.zip
+
+# Rust build artifacts
+target/
+
+# Docker volumes
+pgdata/
+
+# Remember/session files
+.remember/

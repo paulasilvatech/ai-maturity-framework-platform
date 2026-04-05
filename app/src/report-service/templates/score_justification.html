@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="{{ language }}">
+<head>
+    <meta charset="utf-8">
+    <title>{{ t.report_title }} — {{ customer_name }}</title>
+    <style>
+        body { font-family: 'Segoe UI', system-ui, sans-serif; margin: 40px; color: #1a1a1a; font-size: 11pt; }
+        h1 { color: #0066FF; border-bottom: 2px solid #0066FF; padding-bottom: 8px; }
+        h2 { color: #333; margin-top: 30px; }
+        h3 { color: #555; }
+        table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+        th, td { padding: 8px 12px; text-align: left; border-bottom: 1px solid #ddd; }
+        th { background: #f5f5f5; font-weight: 600; }
+        .score { font-weight: 700; font-size: 14pt; }
+        .level-L0 { color: #dc2626; } .level-L1 { color: #f59e0b; }
+        .level-L2 { color: #3b82f6; } .level-L3 { color: #10b981; }
+        .level-L4 { color: #8b5cf6; }
+        .header { display: flex; justify-content: space-between; align-items: center; }
+        .badge { padding: 4px 12px; border-radius: 12px; font-size: 10pt; font-weight: 600; }
+        .P0 { background: #fee2e2; color: #dc2626; } .P1 { background: #fef3c7; color: #d97706; }
+        .P2 { background: #dbeafe; color: #2563eb; } .P3 { background: #f3f4f6; color: #6b7280; }
+        .footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid #ddd; font-size: 9pt; color: #888; }
+    </style>
+</head>
+<body>
+    <h1>{{ t.report_title }}</h1>
+    <p><strong>{{ t.customer_label }}:</strong> {{ customer_name }} | <strong>{{ t.engagement_label }}:</strong> {{ engagement_name }}</p>
+    <p><strong>{{ t.overall_score_label }}:</strong> <span class="score level-{{ overall_level }}">{{ overall_score }} ({{ overall_level }})</span></p>
+
+    <h2>{{ t.methodology_title }}</h2>
+    <p>{{ t.methodology_text }}</p>
+
+    {% for pillar in pillar_scores %}
+    <h2>{{ t.pillar_label }} {{ pillar.pillar }}: {{ pillar.pillar_name }}</h2>
+    <p><strong>{{ t.pillar_score_label }}:</strong> <span class="score level-{{ pillar.maturity_level }}">{{ "%.2f"|format(pillar.overall_score) }} ({{ pillar.maturity_level }})</span></p>
+    <table>
+        <tr><th>{{ t.capability_header }}</th><th>{{ t.weight_header }}</th><th>{{ t.score_header }}</th><th>{{ t.level_header }}</th></tr>
+        {% for cap in pillar.capabilities %}
+        <tr>
+            <td>{{ cap.name }}</td>
+            <td>{{ cap.weight }}</td>
+            <td class="level-{{ cap.level }}">{{ "%.2f"|format(cap.score) }}</td>
+            <td>{{ cap.level }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+    {% endfor %}
+
+    {% if gaps %}
+    <h2>{{ t.gap_analysis_title }}</h2>
+    <table>
+        <tr><th>{{ t.capability_header }}</th><th>{{ t.current_header }}</th><th>{{ t.target_header }}</th><th>{{ t.gap_header }}</th><th>{{ t.priority_header }}</th></tr>
+        {% for gap in gaps %}
+        <tr>
+            <td>{{ gap.capability_name }}</td>
+            <td>{{ "%.2f"|format(gap.current_score) }}</td>
+            <td>{{ gap.target_level }}</td>
+            <td>{{ "%.2f"|format(gap.gap) }}</td>
+            <td><span class="badge {{ gap.priority }}">{{ gap.priority }}</span></td>
+        </tr>
+        {% endfor %}
+    </table>
+    {% endif %}
+
+    {% if overrides %}
+    <h2>{{ t.overrides_title }}</h2>
+    <table>
+        <tr><th>{{ t.question_header }}</th><th>{{ t.original_header }}</th><th>{{ t.adjusted_header }}</th><th>{{ t.reason_header }}</th></tr>
+        {% for o in overrides %}
+        <tr>
+            <td>{{ o.question_id }}</td>
+            <td>{{ o.original_level }}</td>
+            <td>{{ o.adjusted_level }}</td>
+            <td>{{ o.reason }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+    {% endif %}
+
+    <div class="footer">
+        {{ t.generated_by }} | {{ t.confidential }}
+    </div>
+</body>
+</html>
